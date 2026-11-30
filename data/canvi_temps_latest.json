@@ -1,6 +1,6 @@
 {
   "data": "2026-11-30",
-  "actualitzat": "2026-11-30T09:40:20.161Z",
+  "actualitzat": "2026-11-30T09:50:22.026Z",
   "resultats": [
     {
       "punt": {
@@ -13,7 +13,7 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -1.1,
+          "tmaxMati": -1,
           "precMati": 0,
           "ventMaxMati": 4.4,
           "wmoMati": 0,
@@ -62,7 +62,7 @@
           "ventMaxMati": 3.3,
           "wmoMati": 0,
           "tminTarda": 1.2,
-          "tmaxTarda": 5.4,
+          "tmaxTarda": 5.5,
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 4.2,
@@ -150,7 +150,7 @@
           "ventMaxMati": 5.1,
           "wmoMati": 0,
           "tminTarda": -1.1,
-          "tmaxTarda": 3.5,
+          "tmaxTarda": 3.6,
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 2.9,
@@ -233,12 +233,12 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": 3.6,
+          "tmaxMati": 3.9,
           "precMati": 0,
           "ventMaxMati": 4.3,
           "wmoMati": 0,
           "tminTarda": 1,
-          "tmaxTarda": 3,
+          "tmaxTarda": 3.6,
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 5.1,
@@ -277,12 +277,12 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": 3.3,
+          "tmaxMati": 3.9,
           "precMati": 0,
           "ventMaxMati": 5.1,
           "wmoMati": 0,
           "tminTarda": -0.3,
-          "tmaxTarda": 3.5,
+          "tmaxTarda": 3.3,
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 5.8,
