@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-01T19:20:16.761Z",
+  "dataConsulta": "2026-12-02T05:45:16.317Z",
   "avui": {
-    "data": "2026-12-01",
-    "variables": {
-      "estatDelCel": "Cel entre molt ennuvolat i cobert, sobretot per núvols alts i mitjans, tot i que també amb nuvolades al nord-est. Independentment, a Ponent, litoral, prelitoral i a la depressió Central hi haurà núvols baixos.",
-      "precipitacions": "No es descarta alguna roina a punts del quadrant nord-est i la resta del litoral central, sobretot al final del dia. S'acumularan quantitats entre inapreciables i minses.",
-      "temperatures": "Temperatura similar o lleugerament més baixa en general.",
-      "visibilitat": "La visibilitat serà bona en general, si bé es formaran bancs de boira i boirina cap al final del dia a la depressió Central, prelitoral i litoral.",
-      "vent": "Bufarà vent fluix de component est al quadrant nord-est i la resta del litoral nord i central, mentre que a la resta del país serà fluix i variable, amb intervals de component sud al nord de la depressió Central.\nAl final del dia, el vent quedarà fluix i de direcció variable en règim de terral a trams del litoral."
-    }
-  },
-  "dema": {
     "data": "2026-12-02",
     "variables": {
       "estatDelCel": "El cel romandrà mig ennuvolat per alguns núvols alts i mitjans, sobretot al terç oest. Malgrat això, hi haurà molts núvols baixos al litoral, prelitoral i la depressió Central, que deixaran el cel transitòriament molt ennuvolat en aquests sectors, especialment fins a mig matí i novament a partir del vespre. Els més persistents i compactes seran al litoral central i sud.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà més alta, excepte a punts de la depressió Central i del Prepirineu on serà semblant. \nPer la seva banda, la temperatura màxima serà semblant en general, encara que serà lleugerament més alta sobretot a punts de la depressió Central.",
       "visibilitat": "La visibilitat serà bona, si bé fins al final del matí serà regular o dolenta a punts de la depressió Central, les Terres de l'Ebre i punts del prelitoral a causa dels bancs de boira.",
       "vent": "Fins a mig matí i novament al final del dia el vent bufarà fluix i de direcció variable; durant les hores centrals del dia bufarà fluix de component sud-est al litoral central i la Costa Brava, i de component est a la meitat sud del litoral.\nA l'interior del país, el vent serà fluix i de direcció variable al llarg de tot el dia."
+    }
+  },
+  "dema": {
+    "data": "2026-12-03",
+    "variables": {
+      "estatDelCel": "El cel estarà molt ennuvolat o cobert arreu. A partir del final de la tarda s'obriran clarianes per l'oest.\nA banda, fins a mig matí i de nou a finals del dia, hi haurà estrats baixos i boira a molts punts de la depressió Central i del prelitoral sud, així com més aïllats a punts del litoral.",
+      "precipitacions": "És possible algun plugim feble i transitori durant el matí al nord-oest. A la tarda, és probable algun ruixat feble al nord-oest i n'és possible a altres punts de l'interior de la metiat oest. La cota de neu se situarà entre els 2.200 i 2.400 metres. S'acumularan quantitats de precipitació minses.",
+      "temperatures": "La temperatura mínima pujarà lleugerament, mentre que la màxima serà similar o baixarà lleugerament.",
+      "visibilitat": "La visibilitat serà bona en general, especialment durant les hores centrals del dia, tot i que hi haurà nombrosos bancs de boira i boirina matinals a l'interior, sobretot a la depressió Central, que podran ser localment persistents a Ponent.",
+      "vent": "El vent serà fluix i de direcció variable en general, amb predomini del component oest."
     }
   }
 }
