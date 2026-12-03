@@ -1,6 +1,6 @@
 {
   "data": "2026-12-03",
-  "actualitzat": "2026-12-03T05:45:28.930Z",
+  "actualitzat": "2026-12-03T05:50:19.118Z",
   "resultats": [
     {
       "punt": {
@@ -185,8 +185,42 @@
         "lon": 1.942,
         "alt": 2050
       },
-      "avui": null,
-      "dema": null
+      "avui": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": 3.3,
+          "precMati": 0,
+          "ventMaxMati": 3.1,
+          "wmoMati": 3,
+          "tminTarda": 2.3,
+          "tmaxTarda": 5.3,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 1.8,
+          "ventMaxDirTarda": 233,
+          "wmoTarda": 3,
+          "avg30d": 6.534375000000001
+        }
+      },
+      "dema": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": 2.2,
+          "precMati": 0,
+          "ventMaxMati": 1.8,
+          "wmoMati": 3,
+          "tminTarda": 0.1,
+          "tmaxTarda": 3.6,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 2.1,
+          "ventMaxDirTarda": 31,
+          "wmoTarda": 3,
+          "avg30d": 6.534375000000001
+        }
+      }
     },
     {
       "punt": {
@@ -239,8 +273,42 @@
         "lon": 2.345,
         "alt": 2000
       },
-      "avui": null,
-      "dema": null
+      "avui": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": 4.1,
+          "precMati": 0,
+          "ventMaxMati": 2.5,
+          "wmoMati": 3,
+          "tminTarda": 2.7,
+          "tmaxTarda": 5.4,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 1.6,
+          "ventMaxDirTarda": 268,
+          "wmoTarda": 3,
+          "avg30d": 6.624999999999999
+        }
+      },
+      "dema": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": 5.7,
+          "precMati": 0,
+          "ventMaxMati": 3.1,
+          "wmoMati": 3,
+          "tminTarda": 2.1,
+          "tmaxTarda": 6.3,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 3.8,
+          "ventMaxDirTarda": 197,
+          "wmoTarda": 3,
+          "avg30d": 6.624999999999999
+        }
+      }
     }
   ]
 }
