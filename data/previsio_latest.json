@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-03T19:20:15.704Z",
+  "dataConsulta": "2026-12-04T01:13:32.958Z",
   "avui": {
-    "data": "2026-12-03",
-    "variables": {
-      "estatDelCel": "Cel entre molt ennuvolat i cobert arreu.",
-      "precipitacions": "S'espera precipitació feble a punts de l'extrem oest fins a la nit. A més, al final del dia no es descarta algun plugim feble i aïllat a punts del litoral sud. La cota de neu se situarà entre els 2.200 i 2.400 metres. S'acumularan quantitats de precipitació minses.",
-      "temperatures": "La temperatura serà lleugerament més alta en general.",
-      "visibilitat": "La visibilitat serà bona en general, tot i que es tornaran a formar bancs de boira a punts de la depressió Central i prelitoral.",
-      "vent": "El vent serà fluix i de direcció variable en general, amb domini del terral al final del dia al litoral."
-    }
-  },
-  "dema": {
     "data": "2026-12-04",
     "variables": {
       "estatDelCel": "Al matí, en general estarà molt ennuvolat a la depressió Central i al litoral i prelitoral, amb estones de cel cobert, i poc o mig ennuvolat a la resta. A primeres hores de la tarda la nuvolositat tendirà a disminuir, però encara quedaran restes de núvols baixos al nord-est i a la depressió Central, on el cel romandrà entre mig i molt ennuvolat.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà lleugerament més alta. La temperatura màxima serà semblant o lleugerament més alta, si bé a punts de la depressió Central baixarà lleugerament o, localment, de forma moderada.",
       "visibilitat": "La visibilitat serà bona en general. Amb tot, hi haurà bancs de boira i boirina matinals a la depressió Central, sobretot a Ponent, a la vall de l'Ebre i a punts del prelitoral. A Ponent i a l'interior de la vall de l'Ebre poden ser localment persistents fins a migdia.",
       "vent": "El vent bufarà fluix i de direcció variable en general, tot i que predominarà el component sud fluix a la meitat nord del litoral."
+    }
+  },
+  "dema": {
+    "data": "2026-12-05",
+    "variables": {
+      "estatDelCel": "A gran part del país dominarà el cel serè o poc ennuvolat pel pas d'alguns núvols alts i prims. Tot i això, hi haurà estrats baixos a la depressió Central i a la vall de l'Ebre que deixaran el cel molt ennuvolat o cobert al matí i entre mig i molt ennuvolat a partir de migdia. A més, durant les hores centrals també hi haurà intervals de núvols al terç nord, i durant la tarda s'anirà ennuvolant al Pirineu, i el cel quedarà el cel molt ennuvolat o cobert al final de la jornada.",
+      "precipitacions": "No s'espera precipitació.\n",
+      "temperatures": "La temperatura mínima baixarà lleugerament en general. La temperatura màxima serà lleugerament més baixa a la vall de l'Ebre i a la depressió Central, mentre que a la resta no experimentarà canvis importants.",
+      "visibilitat": "La visibilitat serà regular o dolenta fins a primera hora de la tarda a la depressió Central per la presència de bancs de boira i boirina, mentre que la resta de la jornada serà bona o regular. A la resta del país, la visibilitat serà bona o excel·lent en general, tot i que hi haurà bancs de boira i boirina matinals a punts del prelitoral.",
+      "vent": "De matinada i de nou al final del dia, el vent bufarà fluix i de direcció variable, amb predomini del terral al litoral amb alguns cops moderats, i fins i tot algun de fort entre el Delta de l'Ebre i el sud del cap de Salou."
     }
   }
 }
