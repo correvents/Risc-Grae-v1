@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-05T19:20:13.646Z",
+  "dataConsulta": "2026-12-06T05:45:17.515Z",
   "avui": {
-    "data": "2026-12-05",
-    "variables": {
-      "estatDelCel": "Les pròximes hores el cel romandrà cobert o molt ennuvolat per núvols baixos a la Depressió Central. A més, al Pirineu Prepirineu i meitat nord s'incrementarà la nuvolositat deixant el cel entre molt ennuvolat i cobert. A la meitat sud, el cel romandrà poc ennuvolat per alguns núvols alts.",
-      "precipitacions": "Al llarg de la tarda i durant la nit s'espera precipitació al Pirineu i al Prepirineu i, de forma més, feble a altres punts del terç nord. La precipitació serrà feble i s'acumularan quantitats minses, tot i que a cotes altes del Pirineu s'acumularan quantitats poc abundants. La cota de neu baixarà al llarg de la tarda dels 1.800 als 1.600 metres.\n",
-      "temperatures": "La temperatura serà lleugerament més baixa en general tot i que localment baixarà moderadament al Pirineu.",
-      "visibilitat": "La visibilitat serà regular o dolenta durant les pròximes hores a cotes altes del Pirineu i del Prepirineu, així com en alguns sectors de l'altiplà central, per la presència de bancs de boira i boirina. A la resta del país, la visibilitat serà bona o excel·lent.",
-      "vent": "Les pròximes hores el vent bufarà fluix i de direcció variable, amb predomini del vent de component oest a Ponent i a les Terres de l'Ebre. Al final del dia, s'imposarà progressivament el terral al litoral fluix amb algun cop moderat, i la tramuntana moderada al nord del Cap de Creus."
-    }
-  },
-  "dema": {
     "data": "2026-12-06",
     "variables": {
       "estatDelCel": "De matinada el cel romandrà entre mig i molt ennuvolat en general, amb núvols més compactes al Prepirineu occidental. Al matí, hi haurà estrats baixos a la Depressió Central i a les Terres de l'Ebre que deixaran el cel cobert o molt ennuvolat fins a migdia. A la resta, el cel es mantindrà serè o poc ennuvolat, tot i que al litoral podrà romandre mig ennuvolat per núvols baixos cap al migdia. A la tarda, dominarà el cel serè tot i que hi haurà intervals de núvols baixos a punts del litoral central i sud que deixaran el cel mig ennuvolat , localment molt ennuvolat a l'extrem sud.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. La màxima pujarà lleugerament a punts de la Catalunya Central i serà semblant o lleugerament més baixa a la resta del territori.",
       "visibilitat": "La visibilitat serà bona o excel·lent en general, excepte a l'altiplà Central i punts de la Depressió central on serà regular o dolenta per bancs de boira i boirina matinals.",
       "vent": "A l'interior, el vent serà fluix i variable fins al final del matí, tot i que bufarà mestral fluix o moderat a la vall de l'Ebre. A partir d'aleshores, predominarà transitòriament el component est fluix, sobretot a la meitat est. Al litoral bufarà de component nord, amb tramuntana moderada amb ratxes fortes al litoral nord, mentre que a la resta bufarà entre fluix i moderat amb alguns cops forts de mestral al litoral sud i de gregal a la resta."
+    }
+  },
+  "dema": {
+    "data": "2026-12-07",
+    "variables": {
+      "estatDelCel": "Durant el matí hi haurà estrats baixos a la depressió Central que deixaran el cel molt ennuvolat o cobert, a partir de mig matí tendiran a desfer-se pel sector sud de la Depressió Central on el cel quedarà entre mig i poc ennuvolat durant la tarda. A la resta del país, el cel estarà serè en general, tot i que fins a primeres hores del matí hi haurà alguns estrats baixos a punts de la Catalunya Central.",
+      "precipitacions": "No s'espera precipitació.",
+      "temperatures": "La temperatura mínima baixarà lleugerament o localment de forma moderada. La temperatura màxima baixarà lleugerament.",
+      "visibilitat": "Hi haurà bancs de boira a l'oest de la depressió Central que faran que la visibilitat sigui entre regular i dolenta fins al final del matí. En general, aquests bancs de boira minvaran, però podran ser localment persistents al nord de la depressió Central i a l'altiplà Central. A la resta del país, la visibilitat serà bona o excel·lent, tot i que fins a primeres hores del matí hi haurà alguns bancs de boira o boirina a punts del prelitoral, la Catalunya Central i la vall de l'Ebre.",
+      "vent": "El vent serà fluix i variable en general. Tot i això, al litoral predominarà el terral fins a primeres hores del matí i bufarà de component nord al litoral nord. A banda, durant les hores central del dia predominarà el vent de component oest fluix a Ponent, el component sud i est fluix al nord-est i bufarà mestral entre fluix i moderat a la vall de l'Ebre."
     }
   }
 }
