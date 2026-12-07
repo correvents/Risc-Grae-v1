@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-06T19:20:13.943Z",
+  "dataConsulta": "2026-12-07T05:45:13.940Z",
   "avui": {
-    "data": "2026-12-06",
-    "variables": {
-      "estatDelCel": "A la meitat nord dominarà el cel serè o poc ennuvolat, tot i que amb estrats baixos al nord de Ponent, mentre que a la resta el cel estarà ente mig i molt ennuvolat per núvols baixos, sobretot a la meitat sud del litoral i prelitoral, si bé al final del dia tendirà a minvar.",
-      "precipitacions": "No s'espera precipitació.",
-      "temperatures": "La temperatura nocturna serà lleugerament més alta, si bé a punts del terç nord serà semblant o lleugerament més baixa.",
-      "visibilitat": "La visibilitat serà bona o excel·lent en general. Malgrat això, al nord de Ponent serà localment regular amb la formació de bancs de boira i boirina, així com a punts de la meitat sud del prelitoral.",
-      "vent": "A l'interior, el vent serà fluix i variable. Al litoral bufarà vernt de component nord, fluix amb cops moderats."
-    }
-  },
-  "dema": {
     "data": "2026-12-07",
     "variables": {
       "estatDelCel": "Durant el matí hi haurà estrats baixos a la depressió Central que deixaran el cel molt ennuvolat o cobert, a partir de mig matí tendiran a desfer-se al sector oriental i sud de la depressió Central quedant el cel entre mig i poc ennuvolat durant la tarda. Amb tot, a sectors del nord del Pla de Lleida, es mantindrà el cel molt ennuvolat o cobert durant tota la jornada. A la resta del país, el cel estarà serè en general, tot i que fins a primeres hores del matí hi haurà alguns estrats baixos a punts de la Catalunya Central, així com de matinada a punts de la meitat sud del litoral i prelitoral.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima baixarà lleugerament o localment de forma moderada a la meitat nord. La màxima serà semblant.",
       "visibilitat": "Hi haurà bancs de boira a l'oest de la depressió Central que faran que la visibilitat sigui entre regular i dolenta fins al final del matí. En general, aquests bancs de boira minvaran, però podran ser localment persistents al nord de la depressió Central i a l'altiplà Central. A la resta del país, la visibilitat serà excel·lent, tot i que a primeres hores pot ser localment dolenta o regular per bancs de boira i boirines a fondalades de l'interior del quadrant nord-est i del prelitoral.",
       "vent": "El vent serà fluix i variable en general. Tot i això, al litoral predominarà el terral fins a primeres hores del matí i bufarà de component nord al litoral nord. A banda, durant les hores central del dia predominarà el vent de component oest fluix a Ponent, el component sud i est fluix al nord-est i bufarà mestral entre fluix i moderat a la vall de l'Ebre."
+    }
+  },
+  "dema": {
+    "data": "2026-12-08",
+    "variables": {
+      "estatDelCel": "Hi haurà estrats baixos a l'oest de la depressió Central que deixaran el cel molt ennuvolat o cobert al matí, i mig o localment molt ennuvolat a partir de la tarda. A la resta del país, el cel estarà serè en general, tot i que fins a primeres hores del matí hi haurà alguns estrats baixos a la vall de l'Ebre i punts del prelitoral i la Catalunya Central. A darrera hora arribaran alguns núvols alts i prims pel nord del territori.",
+      "precipitacions": "No s'espera precipitació.",
+      "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa al litoral i prelitoral sud. Per la seva banda, la temperatura màxima serà lleugerament més baixa.",
+      "visibilitat": "La visibilitat serà bona o excel·lent en general. Malgrat això, serà dolenta o regular per bancs de boira i boirines matinals a punts de la depressió central que es podran mantenir durant la jornada al nord de la depressió Central.",
+      "vent": "El vent bufarà fluix i de direcció variable a l'inici i al final del dia, tot i que a primera hora hi haurà tramuntana al nord de la Costa Brava, fluixa amb algun cop moderat. A les hores centrals, s'imposarà el vent de component oest fluix a la Depressió Central, el mestral fluix amb algun cop moderat al litoral de Tarragona. A la resta del litoral s'imposarà el garbí fluix durant les hores centrals del dia."
     }
   }
 }
