@@ -1,4 +1,51 @@
 {
-  "dataConsulta": "2026-12-08T09:40:18.050Z",
-  "avisos": []
+  "dataConsulta": "2026-12-08T09:50:14.163Z",
+  "avisos": [
+    {
+      "meteor": "Estat de la mar",
+      "estat": "Vigent",
+      "dataInici": "2026-12-09T12:00Z",
+      "dataFi": "2026-12-10T11:59Z",
+      "dataEmisio": "2026-12-08T09:40Z",
+      "comentari": "La direcció d'onatge predominant serà del NNW. El llindar d’avís és possible que se superi al nord del cap de Creus.",
+      "dies": [
+        {
+          "dia": "2026-12-09",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-10",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
