@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-08T19:20:16.913Z",
+  "dataConsulta": "2026-12-09T05:45:15.638Z",
   "avui": {
-    "data": "2026-12-08",
-    "variables": {
-      "estatDelCel": "Hi haurà estrats baixos a l'oest de la depressió Central que deixaran el cel molt ennuvolat o cobert al llarg del dia, com també a punts de la Conca de Tremp.\nA la resta del país, el cel estarà poc o mig ennuvolat per núvols alts i prims, així com per núvols mitjans a partir del vespre. ",
-      "precipitacions": "No s'espera precipitació.",
-      "temperatures": "La temperatura serà lleugerament més baixa.",
-      "visibilitat": "La visibilitat serà bona o excel·lent en general. Malgrat això, serà dolenta o regular per bancs de boira i boirines a la depressió Central, que es podran mantenir durant tota la jornada a Ponent, a l'altiplà Central i a punts de la Conca de Tremp.",
-      "vent": "Al final del dia el vent bufarà fluix i de direcció variable a l'interior i es reforçarà el mestral al litoral sud amb alguns cops forts."
-    }
-  },
-  "dema": {
     "data": "2026-12-09",
     "variables": {
       "estatDelCel": "Al llarg del dia creuaran bandes de núvols alts que deixaran el cel poc o mig ennuvolat, si bé també n'hi haurà de mitjans a la meitat nord, que puntualment deixaran el cel entre mig i molt ennuvolat al Pirineu i Prepirineu, sobretot al matí.\nA més, durant el matí hi haurà estrats baixos a la depressió Central, que deixaran el cel molt ennuvolat o cobert, però que tendiran a dissipar-se a migdia, si bé podran persistir al nord de Ponent. Independentment, es formaran alguns núvols baixos al litoral i prelitoral central fins a migdia.",
@@ -18,6 +8,16 @@
       "temperatures": "Tant la temperatura mínima com la màxima es mantindran semblants, o lleugerament més baixes. Tot i això, la màxima podrà pujar al sud de Ponent. Ambient fred a l'altiplà Central i al nord i est de Ponent, on la màxima no superarà els 8 °C. Per altra banda, hi haurà inversió tèrmica matinal.",
       "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això, serà regular o dolenta fins a mig matí a la depressió Central i fondalades interiors per la presència de bancs de boira i boirina matinals, que podran persistir tot el dia al nord de Ponent.",
       "vent": "Durant les primeres hores i de nou al final del dia, el vent bufarà fluix i de direcció variable a l'interior i bufarà terral entre fluix i moderat al litoral. Al centre de la jornada s'imposarà el vent de component oest fluix a la depressió Central i hi haurà intervals de component est al litoral central; a la resta el vent serà fluix i variable.\nIndependentment, a les Terres de l'Ebre i al nord de l'Alt Empordà bufarà mestral, moderat amb cops forts durant el dia. Amb tot, podrà bufar amb cops molt forts durant la tarda al nord de l'Alt Empordà."
+    }
+  },
+  "dema": {
+    "data": "2026-12-10",
+    "variables": {
+      "estatDelCel": "Al llarg del dia creuaran bandes de núvols alts que deixaran el cel poc o mig ennuvolat; a partir de mitja tarda augmentaran i, alhora, n'arribaran de mitjans, de manera que el cel quedarà entre mig i molt ennuvolat a la meitat nord del país.\nA més, durant el matí hi haurà estrats baixos a la depressió Central, a la vall de l'Ebre i a valls del Prepirineu i prelitoral que deixaran el cel molt ennuvolat o cobert, però que tendiran a dissipar-se a migdia, excepte al nord i est de Ponent, on romandran tot el jorn. \nIndependentment, a partir de mitja tarda arribaran núvols baixos al vessant nord del Pirineu que deixaran el cel cobert al final de la jornada.",
+      "precipitacions": "Al final del dia és possible precipitació a cotes altes del vessant nord del Pirineu. Serà feble, minsa, i la cota de neu rondarà els 1.800 metres.",
+      "temperatures": "La temperatura mínima no experimentarà canvis importants, mentre que la màxima pujarà lleugerament, excepte als indrets afectats per la boira persistent.",
+      "visibilitat": "La visibilitat serà excel·lent en general. Malgrat això, serà regular o dolenta al matí a la depressió Central i fondalades interiors per la presència de bancs de boira i boirina matinals, que seran persistents al nord i est de Ponent.",
+      "vent": "Durant les primeres hores i de nou al final del dia, el vent bufarà fluix i de direcció variable, tot i que a les Terres de l'Ebre i al nord de l'Alt Empordà bufarà mestral, moderat amb alguns cops forts, i hi haurà terral entre fluix i moderat a la resta del litoral. Al centre de la jornada s'imposarà el vent de component oest fluix a la depressió Central, mentre que persistirà el vent del nord-oest a les Terres de l'Ebre i a l'Empordà. Al quadrant nord-est es mantindrà fluix i variable durant tot el dia."
     }
   }
 }
