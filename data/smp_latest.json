@@ -1,13 +1,13 @@
 {
-  "dataConsulta": "2026-12-10T14:36:13.979Z",
+  "dataConsulta": "2026-12-10T19:20:15.973Z",
   "avisos": [
     {
       "meteor": "Vent",
       "estat": "Vigent",
-      "dataInici": "2026-12-11T06:00Z",
+      "dataInici": "2026-12-11T00:00Z",
       "dataFi": "2026-12-11T23:59Z",
-      "dataEmisio": "2026-12-10T08:59Z",
-      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís es superarà als cims.",
+      "dataEmisio": "2026-12-10T16:09Z",
+      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís se superarà als cims.",
       "dies": [
         {
           "dia": "2026-12-11",
@@ -17,13 +17,26 @@
               "comarca": 8,
               "comarcaNom": "Baix Camp",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "00-06",
                 "06-12",
                 "12-18",
                 "18-00"
+              ]
+            },
+            {
+              "zona": "Empordà",
+              "comarca": 2,
+              "comarcaNom": "Alt Empordà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
+              "periodes": [
+                "12-18"
               ]
             },
             {
