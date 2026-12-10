@@ -1,196 +1,13 @@
 {
-  "dataConsulta": "2026-12-10T05:50:15.118Z",
+  "dataConsulta": "2026-12-10T09:40:21.766Z",
   "avisos": [
-    {
-      "meteor": "Estat de la mar",
-      "estat": "Ampliat",
-      "dataInici": "2026-12-09T12:00Z",
-      "dataFi": "2026-12-10T11:59Z",
-      "dataEmisio": "2026-12-09T08:34Z",
-      "comentari": "La direcció d'onatge predominant serà del NNW. El llindar d’avís és possible que se superi al nord del cap de Creus.",
-      "dies": [
-        {
-          "dia": "2026-12-09",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "12-18",
-                "18-00"
-              ]
-            }
-          ]
-        },
-        {
-          "dia": "2026-12-10",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "00-06",
-                "06-12"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "meteor": "Estat de la mar",
-      "estat": "Vigent",
-      "dataInici": "2026-12-09T18:00Z",
-      "dataFi": "2026-12-10T11:59Z",
-      "dataEmisio": "2026-12-09T16:23Z",
-      "comentari": "La direcció d'onatge predominant serà del NNW. El llindar d’avís és possible que se superi al nord del cap de Creus.",
-      "dies": [
-        {
-          "dia": "2026-12-09",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "18-00"
-              ]
-            }
-          ]
-        },
-        {
-          "dia": "2026-12-10",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "00-06",
-                "06-12"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "meteor": "Estat de la mar",
-      "estat": "Ampliat",
-      "dataInici": "2026-12-09T12:00Z",
-      "dataFi": "2026-12-10T11:59Z",
-      "dataEmisio": "2026-12-08T16:39Z",
-      "comentari": "La direcció d'onatge predominant serà del NNW. El llindar d’avís és possible que se superi al nord del cap de Creus.",
-      "dies": [
-        {
-          "dia": "2026-12-09",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "12-18",
-                "18-00"
-              ]
-            }
-          ]
-        },
-        {
-          "dia": "2026-12-10",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "00-06",
-                "06-12"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "meteor": "Estat de la mar",
-      "estat": "Ampliat",
-      "dataInici": "2026-12-09T12:00Z",
-      "dataFi": "2026-12-10T11:59Z",
-      "dataEmisio": "2026-12-08T09:40Z",
-      "comentari": "La direcció d'onatge predominant serà del NNW. El llindar d’avís és possible que se superi al nord del cap de Creus.",
-      "dies": [
-        {
-          "dia": "2026-12-09",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "12-18",
-                "18-00"
-              ]
-            }
-          ]
-        },
-        {
-          "dia": "2026-12-10",
-          "afectacions": [
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "00-06",
-                "06-12"
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "meteor": "Vent",
       "estat": "Vigent",
       "dataInici": "2026-12-11T06:00Z",
       "dataFi": "2026-12-11T23:59Z",
-      "dataEmisio": "2026-12-09T16:23Z",
-      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís es podrà superar als cims.",
+      "dataEmisio": "2026-12-10T08:59Z",
+      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís es superarà als cims.",
       "dies": [
         {
           "dia": "2026-12-11",
@@ -214,10 +31,11 @@
               "comarca": 15,
               "comarcaNom": "Cerdanya",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18",
                 "18-00"
               ]
@@ -227,10 +45,11 @@
               "comarca": 25,
               "comarcaNom": "Pallars Jussà",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18",
                 "18-00"
               ]
@@ -240,10 +59,11 @@
               "comarca": 5,
               "comarcaNom": "Alta Ribagorça",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18",
                 "18-00"
               ]
@@ -253,10 +73,11 @@
               "comarca": 39,
               "comarcaNom": "Aran",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18",
                 "18-00"
               ]
@@ -266,10 +87,11 @@
               "comarca": 26,
               "comarcaNom": "Pallars Sobirà",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18",
                 "18-00"
               ]
@@ -279,10 +101,11 @@
               "comarca": 31,
               "comarcaNom": "Ripollès",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18",
                 "18-00"
               ]
@@ -292,8 +115,8 @@
               "comarca": 9,
               "comarcaNom": "Baix Ebre",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
               "periodes": [
                 "06-12",
@@ -306,8 +129,8 @@
               "comarca": 22,
               "comarcaNom": "Montsià",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
               "periodes": [
                 "06-12",
