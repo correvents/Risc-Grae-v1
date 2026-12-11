@@ -1,13 +1,13 @@
 {
-  "dataConsulta": "2026-12-11T06:15:54.826Z",
+  "dataConsulta": "2026-12-11T09:40:21.592Z",
   "avisos": [
     {
       "meteor": "Vent",
       "estat": "Ampliat",
-      "dataInici": "2026-12-11T06:00Z",
+      "dataInici": "2026-12-11T00:00Z",
       "dataFi": "2026-12-11T23:59Z",
-      "dataEmisio": "2026-12-10T08:59Z",
-      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís es superarà als cims.",
+      "dataEmisio": "2026-12-10T16:09Z",
+      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís se superarà als cims.",
       "dies": [
         {
           "dia": "2026-12-11",
@@ -17,13 +17,26 @@
               "comarca": 8,
               "comarcaNom": "Baix Camp",
               "nivell": "Groc",
-              "grauPerill": 2,
-              "probabilitat": "Probable",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "00-06",
                 "06-12",
                 "12-18",
                 "18-00"
+              ]
+            },
+            {
+              "zona": "Empordà",
+              "comarca": 2,
+              "comarcaNom": "Alt Empordà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
+              "periodes": [
+                "12-18"
               ]
             },
             {
@@ -145,9 +158,9 @@
     {
       "meteor": "Vent",
       "estat": "Vigent",
-      "dataInici": "2026-12-11T00:00Z",
+      "dataInici": "2026-12-11T06:00Z",
       "dataFi": "2026-12-11T23:59Z",
-      "dataEmisio": "2026-12-10T16:09Z",
+      "dataEmisio": "2026-12-11T08:19Z",
       "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís se superarà als cims.",
       "dies": [
         {
@@ -162,10 +175,21 @@
               "probabilitat": "Molt probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
-                "00-06",
                 "06-12",
                 "12-18",
                 "18-00"
+              ]
+            },
+            {
+              "zona": "Camp de Tarragona",
+              "comarca": 36,
+              "comarcaNom": "Tarragonès",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "06-12"
               ]
             },
             {
@@ -178,6 +202,159 @@
               "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
               "periodes": [
                 "12-18"
+              ]
+            },
+            {
+              "zona": "Penedès",
+              "comarca": 12,
+              "comarcaNom": "Baix Penedès",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Central",
+              "comarca": 15,
+              "comarcaNom": "Cerdanya",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Central",
+              "comarca": 25,
+              "comarcaNom": "Pallars Jussà",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Oriental",
+              "comarca": 31,
+              "comarcaNom": "Ripollès",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Terres de l'Ebre",
+              "comarca": 9,
+              "comarcaNom": "Baix Ebre",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Terres de l'Ebre",
+              "comarca": 22,
+              "comarcaNom": "Montsià",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Vent",
+      "estat": "Ampliat",
+      "dataInici": "2026-12-11T06:00Z",
+      "dataFi": "2026-12-11T23:59Z",
+      "dataEmisio": "2026-12-10T08:59Z",
+      "comentari": "El vent bufarà de component nord i oest. Al Pirineu el llindar d'avís es superarà als cims.",
+      "dies": [
+        {
+          "dia": "2026-12-11",
+          "afectacions": [
+            {
+              "zona": "Camp de Tarragona",
+              "comarca": 8,
+              "comarcaNom": "Baix Camp",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
               ]
             },
             {
