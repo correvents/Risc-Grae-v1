@@ -1,13 +1,13 @@
 {
-  "dataConsulta": "2026-12-12T09:40:15.078Z",
+  "dataConsulta": "2026-12-12T13:45:15.664Z",
   "avui": {
     "data": "2026-12-12",
     "variables": {
       "estatDelCel": "Durant el matí predominarà el cel serè o poc ennuvolat pel pas de franges de núvols alts i mitjans, més abundants a partir de migdia. Tot i això, fins a migdia i a partir del vespre hi haurà núvols baixos a la depressió Central i a punts del litoral central. A més, al final del dia, se'n formaran a punts de la Costa Brava, com també al massís del Port i al vessant nord del Pirineu.",
       "precipitacions": "No s'espera precipitació.",
-      "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. Per la seva part, la màxima baixarà entre lleugerament i moderadament, excepte a Ponent on quedarà semblant o lleugerament més alta.",
+      "temperatures": "La temperatura màxima baixarà entre lleugerament i moderadament, excepte a Ponent on quedarà semblant o lleugerament més alta.",
       "visibilitat": "Visibilitat entre bona i excel·lent, si bé fins a migdia quedarà regular o dolenta a punts de la depressió Central per la presència de boira, com també al vessant nord del Pirineu i al massís del Port al final del dia.\n",
-      "vent": "Durant les primeres hores i de nou al final del dia, el vent bufarà fluix i de direcció variable, tot i que a les Terres de l'Ebre i al nord de l'Alt Empordà bufarà mestral, moderat amb alguns cops forts, mentre que hi haurà terral entre fluix i moderat a la resta del litoral. Al centre de la jornada s'imposarà el vent de component oest entre fluix i moderat a la depressió Central, mentre que persistirà el vent del nord-oest a les Terres de l'Ebre i a l'Empordà. Al quadrant nord-est es mantindrà fluix i variable durant tot el dia."
+      "vent": "A les Terres de l'Ebre i al nord de l'Alt Empordà bufarà mestral, moderat amb alguns cops forts, mentre que hi haurà terral entre fluix i moderat a la resta del litoral. Al centre de la jornada s'imposarà el vent de component oest entre fluix i moderat a la depressió Central, mentre que persistirà el vent del nord-oest moderat a les Terres de l'Ebre i a l'Empordà."
     }
   },
   "dema": {
@@ -15,9 +15,9 @@
     "variables": {
       "estatDelCel": "En conjunt dominarà el cel serè o poc ennuvolat per algunes bandes de núvols alts i mitjans que es faran més abundants al final del dia per l'extrem nord-occidental.\nA banda, hi haurà estrats baixos a la depressió Central, que persistiran tota la jornada a Ponent i punts del nord de la vall de l'Ebre, així com n'hi haurà alguns al vessant nord del Pirineu de matinada i de nou al final del jorn.",
       "precipitacions": "No s'espera precipitació.",
-      "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. Per la seva part, la màxima serà semblant tot i que baixarà entre lleugerament i moderadament a punts de Ponent.",
-      "visibilitat": "Visibilitat entre bona i excel·lent, si bé fins a migdia quedarà regular o dolenta a punts de la depressió Central per la presència de boira, que serà localment persistent a Ponent.\n",
-      "vent": "Vent fluix i de direcció variable fins a mig matí i de nou al final del dia, amb terral entre fluix i moderat al litoral, amb alguns cops forts locals.\nLa resta del dia s'imposarà l'oest fluix amb cops moderats al terç sud, i el sud fluix a la costa central. A la resta del territori, continuarà fluix i variable."
+      "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. Per la seva part, la màxima baixarà entre lleugerament i moderadament a punts de Ponent, mentre que serà lleugerament més alta a la meitat est.",
+      "visibilitat": "Visibilitat entre bona i excel·lent, si bé fins a migdia quedarà regular o dolenta a punts de la depressió Central per la presència de boira, que serà localment persistent al nord de Ponent.\n",
+      "vent": "Vent fluix i de direcció variable fins a mig matí i de nou al final del dia, amb terral entre fluix i moderat al litoral, amb alguns cops forts locals.\nLa resta del dia s'imposarà l'oest fluix amb cops moderats al terç sud, el sud fluix a la costa central i tramuntana fluixa amb algun cop moderat a l'Alt Empordà."
     }
   }
 }
