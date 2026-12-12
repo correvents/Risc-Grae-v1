@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-11T19:20:18.588Z",
+  "dataConsulta": "2026-12-12T05:45:19.215Z",
   "avui": {
-    "data": "2026-12-11",
-    "variables": {
-      "estatDelCel": "Els núvols alts i mitjans tendiran a minvar al final del dia i quedarà serè, amb alguns núvols baixos que es formaran al nord del litoral central. \nA banda, al vessant nord del Pirineu, el cel romandrà molt ennuvolat o cobert per núvols baixos al llarg del dia, així com continuaran els estrats baixos Ponent i punts del prelitoral sud.",
-      "precipitacions": "Al vessant nord del Pirineu s'espera precipitació feble i intermitent, sobretot als cims. En general, s'acumularan quantitats minses o localment poc abundants. Malgrat això, a les cotes altes del vessant nord podran ser localment moderades i acumular quantitats abundants.\nLa cota de neu voltarà els 1.600 metres.",
-      "temperatures": "La temperatura pujarà entre lleugerament i moderadament arreu. ",
-      "visibilitat": "La visibilitat serà excel·lent o bona en general. Malgrat això, serà regular o dolenta al nord i est de Ponent i a l'altiplà Central per bancs de boira o boirina persistents. A banda, serà entre regular i dolenta a l'extrem nord del Pirineu al llarg del dia i localment a punts del massís del Port.",
-      "vent": "El vent bufarà fluix i de direcció variable a l'interior, i hi haurà terral entre fluix i moderat al litoral. Tot i això, a les Terres de l'Ebre, al nord de l'Alt Empordà i als cims del Pirineu bufarà vent de component nord i oest moderat amb cops entre forts i molt forts."
-    }
-  },
-  "dema": {
     "data": "2026-12-12",
     "variables": {
       "estatDelCel": "Durant el matí predominarà el cel serè o poc ennuvolat pel pas de franges de núvols alts i mitjans, més abundants a partir de migdia. Tot i això, fins a migdia i a partir del vespre hi haurà núvols baixos a la depressió Central i a punts del litoral central. A més, al final del dia, se'n formaran a punts de la Costa Brava, com també al massís del Port i al vessant nord del Pirineu.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. Per la seva part, la màxima baixarà entre lleugerament i moderadament, excepte a Ponent on quedarà semblant o lleugerament més alta.",
       "visibilitat": "Visibilitat entre bona i excel·lent, si bé fins a migdia quedarà regular o dolenta a punts de la depressió Central per la presència de boira, com també al vessant nord del Pirineu i al massís del Port al final del dia.\n",
       "vent": "Durant les primeres hores i de nou al final del dia, el vent bufarà fluix i de direcció variable, tot i que a les Terres de l'Ebre i al nord de l'Alt Empordà bufarà mestral, moderat amb alguns cops forts, mentre que hi haurà terral entre fluix i moderat a la resta del litoral. Al centre de la jornada s'imposarà el vent de component oest entre fluix i moderat a la depressió Central, mentre que persistirà el vent del nord-oest a les Terres de l'Ebre i a l'Empordà. Al quadrant nord-est es mantindrà fluix i variable durant tot el dia."
+    }
+  },
+  "dema": {
+    "data": "2026-12-13",
+    "variables": {
+      "estatDelCel": "En conjunt dominarà el cel serè o poc ennuvolat per algunes bandes de núvols alts i mitjans que es faran més abundants al final del dia per l'extrem nord-occidental.\nA banda, hi haurà estrats baixos a la depressió Central, que persistiran tota la jornada a Ponent i punts del nord de la vall de l'Ebre, així com n'hi haurà alguns al vessant nord del Pirineu de matinada i de nou al final del jorn.",
+      "precipitacions": "No s'espera precipitació.",
+      "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. Per la seva part, la màxima serà semblant tot i que baixarà entre lleugerament i moderadament a punts de Ponent.",
+      "visibilitat": "Visibilitat entre bona i excel·lent, si bé fins a migdia quedarà regular o dolenta a punts de la depressió Central per la presència de boira, que serà localment persistent a Ponent.\n",
+      "vent": "Vent fluix i de direcció variable fins a mig matí i de nou al final del dia, amb terral entre fluix i moderat al litoral, amb alguns cops forts locals.\nLa resta del dia s'imposarà l'oest fluix amb cops moderats al terç sud, i el sud fluix a la costa central. A la resta del territori, continuarà fluix i variable."
     }
   }
 }
