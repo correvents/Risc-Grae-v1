@@ -1,8 +1,8 @@
 {
   "data": "2026-12-15",
-  "actualitzat": "2026-12-15T09:50:16.084Z",
+  "actualitzat": "2026-12-15T13:45:19.548Z",
   "font": "ICGC - Institut Cartogràfic i Geològic de Catalunya",
-  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-14_cat.pdf",
+  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-15_cat.pdf",
   "zones": [
     {
       "nom": "Aran - Franja Nord Pallaresa",
@@ -12,16 +12,16 @@
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "Trobem neu al terra a partir dels 1800 m. El mantell és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general els gruixos a 2200 m es troben a l'entorn dels 25 cm; uns 35-45 cm als punts més sobre acumulats.",
-      "tendencia": "Les capes febles persistents es mantindran fràgils. Evolució del grau de perill: ESTACIONARI ",
+      "distribucio_mantell": "Trobem neu al terra a partir dels 1800 m. El mantell és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2200 m es troben a l'entorn dels 25 cm, amb sobreacumulacions locals d'entre 30 i 45 cm.",
+      "tendencia": "A partir de dijous les capes febles es mantindran fràgils i augmentarà el perill per neu recent i plaques de vent. Evolució del grau de perill: EN ASCENS",
       "problems": [
         {
-          "id_problema": 14472,
+          "id_problema": 14474,
           "id_zona": "1",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
           "origen": "2",
-          "tendencia": "1",
+          "tendencia": "2",
           "mida": "1",
           "priority": "1"
         }
