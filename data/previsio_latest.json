@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-14T19:20:14.613Z",
+  "dataConsulta": "2026-12-15T05:45:14.371Z",
   "avui": {
-    "data": "2026-12-14",
-    "variables": {
-      "estatDelCel": "Predomini del cel serè o poc ennuvolat en general, amb algun núvol alt poc important. Malgrat això, a la depressió Central es mantindrà el cel molt ennuvolat o cobert per núvols baixos.",
-      "precipitacions": "No s'espera precipitació.",
-      "temperatures": "La temperatura serà semblant.",
-      "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Amb tot, serà regular o dolenta a Ponent.\n",
-      "vent": "El vent serà fluix i de direcció variable, amb terral entre fluix i moderat al litoral. Tot i això, a l'Alt Empordà i a les Terres de l'Ebre bufarà de component nord i oest amb alguns cops forts."
-    }
-  },
-  "dema": {
     "data": "2026-12-15",
     "variables": {
       "estatDelCel": "Durant tota la jornada predominarà el cel serè o poc ennuvolat pel pas d'alguns núvols alts. Tot i això, a la depressió Central es mantindrà el cel cobert per núvols baixos, minvant la nuvolositat durant la tarda pel sud de la depressió Central i a la Plana de Vic on el cel quedarà entre poc i mig ennuvolat. A la resta de la depressió Central el cel romandrà molt ennuvolat o cobert durant tota la jornada. A més, al final de la jornada es formaran alguns núvols baixos al sud de la Costa Brava i nord del litoral central que deixaran el cel mig ennuvolat en aquest sector.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. La màxima serà lleugerament més alta, tret dels sectors ennuvolats de la depressió Central i de la Conca de Tremp on les màximes es mantindran molt baixes. Hi haurà una inversió tèrmica molt marcada.",
       "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Amb tot, fins a migdia serà dolenta a punts de la depressió Central per la presència de boira, que serà localment persistent a Ponent.\n",
       "vent": "El vent bufarà fluix i variable, amb predomini del terral al litoral durant les primeres hores del dia. Amb tot, a la vall de l'Ebre bufarà vent del nord-oest durant el matí, moderat amb algun cop fort, com també tramuntana entre fluixa i moderada a l'extrem nord de l'Empordà."
+    }
+  },
+  "dema": {
+    "data": "2026-12-16",
+    "variables": {
+      "estatDelCel": "Durant el matí cel cobert per núvols baixos a la depressió Central i cel entre mig i molt ennuvolat al litoral sud i nord. A la resta del territori cel entre poc i mig ennuvolat pel pas de bandes de núvols alts i mitjans. A la tarda, la nuvolositat baixa tendirà a minvar al sector oriental i sud de la depressió Central, però es mantindrà al pla de Lleida. A més, durant la tarda augmentaran els núvols mitjans que deixaran el cel mig o molt ennuvolat, i persistiran alguns intervals de núvols baixos al sector central del litoral i prelitoral.",
+      "precipitacions": "No s'espera precipitació.",
+      "temperatures": "La temperatura mínima serà semblant. La màxima es mantindrà sense grans canvis, tret de Ponent i l'extrem nord-est on serà lleugerament més alta. ",
+      "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això a la depressió central durant el matí i durant la tarda al sector del Pla de Lleida podrà ser dolenta per la presència de bancs de boira i boirina. A més, podrà ser transitòriament dolenta durant el matí en alguns punts del prelitoral sud.",
+      "vent": "A primera hora el vent bufarà fluix i de direcció variable. Al llarg del matí s'imposarà el garbí fluix amb algun cop moderat al litoral central i el terral a la resta del litoral. A les hores centrals del dia s'imposarà el vent de component sud en general, bufant moderat amb cops forts al litoral i prelitoral nord. "
     }
   }
 }
