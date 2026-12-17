@@ -1,29 +1,39 @@
 {
   "data": "2026-12-17",
-  "actualitzat": "2026-12-17T13:45:20.456Z",
+  "actualitzat": "2026-12-17T14:15:46.715Z",
   "font": "ICGC - Institut Cartogràfic i Geològic de Catalunya",
-  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-16_cat.pdf",
+  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-17_cat.pdf",
   "zones": [
     {
       "nom": "Aran - Franja Nord Pallaresa",
       "id_zona": "1",
-      "perill": "FEBLE (1)",
-      "perill_numeric": 1,
+      "perill": "MODERAT (2)",
+      "perill_numeric": 2,
       "cota_critica": "",
-      "situacio_primaria": "Capes febles persistents",
-      "situacio_secundaria": "",
-      "distribucio_mantell": "Trobem neu al terra a partir dels 1800 m. El mantell és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2200 m es mouen entre 20 i 30, cm, localment una mica més.",
+      "situacio_primaria": "Neu ventada",
+      "situacio_secundaria": "Capes febles persistents",
+      "distribucio_mantell": "El mantell és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2.200 m es mouen entre 20 i 30, cm, localment una mica més. Les nevades previstes faran augmentar una mica aquests gruixos generals.",
       "tendencia": "Augmentarà el perill per neu recent i plaques de vent, que se sumaran a les capes febles ja existents. Evolució del grau de perill: EN ASCENS",
       "problems": [
         {
-          "id_problema": 14475,
+          "id_problema": 14477,
+          "id_zona": "1",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "1",
+          "tendencia": "1",
+          "mida": "1",
+          "priority": "1"
+        },
+        {
+          "id_problema": 14476,
           "id_zona": "1",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
           "origen": "2",
           "tendencia": "2",
           "mida": "1",
-          "priority": "1"
+          "priority": "2"
         }
       ]
     },
@@ -101,8 +111,8 @@
     }
   ],
   "resum": {
-    "perill_maxim": "FEBLE",
-    "perill_maxim_numeric": 1,
+    "perill_maxim": "MODERAT",
+    "perill_maxim_numeric": 2,
     "zones_alt_perill": [],
     "recomanacio": "Precaució en zones exposades."
   }
