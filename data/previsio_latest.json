@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-16T19:20:17.777Z",
+  "dataConsulta": "2026-12-17T05:45:19.270Z",
   "avui": {
-    "data": "2026-12-16",
-    "variables": {
-      "estatDelCel": "El cel estarà poc o mig ennuvolat per núvols alts i mitjans que seran més abundants a la meitat est. Amb el pas de les hores, la nuvolositat augmentarà a punts del litoral i prelitoral. \nA més, hi haurà alguns bancs d'estrats baixos a punts de l'oest de la depressió Central.",
-      "precipitacions": "No s'espera precipitació.",
-      "temperatures": "Temperatura lleugerament o moderadament més alta, tot i que a punts de Ponent, Pirineu i Prepirineu serà similar o lleugerament més baixa.",
-      "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això, hi haurà alguns bancs de boira o boirina a l'oest de la depressió central i a la vall de l'Ebre.",
-      "vent": "Predominarà el vent fluix amb cops moderats de component sud i oest, més reforçat al litoral i al quadrant nord-est. Al final del dia, quedarà fluix i de direcció variable a l'interior."
-    }
-  },
-  "dema": {
     "data": "2026-12-17",
     "variables": {
       "estatDelCel": "La nuvolositat augmentarà ràpidament i el cel quedarà cobert o molt ennuvolat fins a mitja tarda. A partir de llavors, la nuvolositat minvarà pel terç sud, tot i que els núvols encara seran abundants fins al final del dia a punts del Pirineu, Prepirineu i quadrant nord-est. ",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà lleugerament o moderadament més alta i la màxima serà semblant o lleugerament, puntualment moderadament, més baixa. ",
       "visibilitat": "La visibilitat serà entre bona i regular en general, localment dolenta, a causa d'alguns bancs de boira o boirina.",
       "vent": "De matinada el vent bufarà fluix i de direcció variable. Al matí, bufarà entre fluix i moderat de component sud al litoral i fluix de l'est a l'interior. A partir del migdia, s'anirà imposant el vent entre fluix i moderat de component nord i oest, amb mestral al terç sud i llebeig al litoral que bufarà amb cops forts Amb tot, a l'interior del quadrant nord-est hi haurà estones de vent fluix i de direcció variable."
+    }
+  },
+  "dema": {
+    "data": "2026-12-18",
+    "variables": {
+      "estatDelCel": "La nuvolositat augmentarà d'oest a est fins a quedar molt ennuvolat o cobert. A partir de la tarda els núvols minvaran, tot i que encara es mantindrà molt ennuvolat al terç nord, i mig o molt ennuvolat a la resta. ",
+      "precipitacions": "Al matí arribarà precipitació feble a la meitat oest del país que de forma més dispersa podrà arribar a la resta fins al migdia. \nA partir de llavors i fins a mitja tarda, és probable alguna precipitació feble al quadrant nord-est i a l'extrem nord. S'acumularan quantitats de precipitació minses o poc abundants. La cota de neu voltarà els 1.200 metres, tot i que serà més baixa a les valls del Pirineu i Prepirineu occidental al matí.",
+      "temperatures": "Temperatura mínima lleugerament més baixa i màxima similar o lleugerament més baixa.",
+      "visibilitat": "La visibilitat serà bona o regular en general, si bé es podran formar alguns bancs de boira o boirina matinals a la depressió Central.",
+      "vent": "El vent bufarà entre fluix amb cops moderats de component oest i nord, amb predomini del llebeig amb ratxes fortes al litoral fins al migdia. A la tarda s'imposarà la tramuntana moderada amb ratxes fortes a l'Empordà i el mestral moderat amb ratxes fortes al terç sud. Al final del dia quedarà fluix i de direcció variable a l'interior.\n"
     }
   }
 }
