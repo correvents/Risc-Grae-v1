@@ -1,8 +1,8 @@
 {
   "data": "2026-12-18",
-  "actualitzat": "2026-12-18T09:50:20.843Z",
+  "actualitzat": "2026-12-18T13:45:24.404Z",
   "font": "ICGC - Institut Cartogràfic i Geològic de Catalunya",
-  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-17_cat.pdf",
+  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-18_cat.pdf",
   "zones": [
     {
       "nom": "Aran - Franja Nord Pallaresa",
@@ -12,11 +12,11 @@
       "cota_critica": "",
       "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "Capes febles persistents",
-      "distribucio_mantell": "El mantell és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2.200 m es mouen entre 20 i 30, cm, localment una mica més. Les nevades previstes faran augmentar una mica aquests gruixos generals.",
-      "tendencia": "Augmentarà el perill per neu recent i plaques de vent, que se sumaran a les capes febles ja existents. Evolució del grau de perill: EN ASCENS",
+      "distribucio_mantell": "Trobem neu nova a partir de 1.500 m, però el mantell encara és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2.200 m es mouen entre 20 i 30, cm, localment una mica més. Les nevades previstes de final del cap de setmana faran augmentar aquests gruixos generals.",
+      "tendencia": "Augmentarà el perill sensiblement per neu recent i plaques de vent de cara a dilluns. Evolució del grau de perill: EN ASCENS",
       "problems": [
         {
-          "id_problema": 14477,
+          "id_problema": 14478,
           "id_zona": "1",
           "id_tipus_situacio": "2",
           "tipus_situacio": "Neu ventada",
@@ -26,7 +26,7 @@
           "priority": "1"
         },
         {
-          "id_problema": 14476,
+          "id_problema": 14479,
           "id_zona": "1",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",

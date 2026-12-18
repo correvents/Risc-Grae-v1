@@ -1,4 +1,33 @@
 {
-  "actualitzat": "2026-12-18T09:50:22.715Z",
-  "plans": []
+  "actualitzat": "2026-12-18T13:45:22.174Z",
+  "plans": [
+    {
+      "plaicona": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT.png"
+      },
+      "plaacronim": "PROCICAT",
+      "planom": "PROCICAT",
+      "plafase": "PREALERTA",
+      "plaactivat": "NO",
+      "fasedatahora": "18/12/2026 10:55",
+      "comunicatpdf": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129639_INICI--NOACTIVAT_PROCICAT_202612181128.pdf"
+      },
+      "descripcio": "SMP Estat de la Mar (Perill 2/6) 19/12 - Onatge"
+    },
+    {
+      "plaicona": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT_VENT.png"
+      },
+      "plaacronim": "VENTCAT",
+      "planom": "Pla Especial d'Emergències per Risc de Vent a Catalunya",
+      "plafase": "PREALERTA",
+      "plaactivat": "NO",
+      "fasedatahora": "18/12/2026 11:08",
+      "comunicatpdf": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129638_INICI--NOACTIVAT_VENTCAT_202612181151.pdf"
+      },
+      "descripcio": "SMP Vent 1/6 19 i 20/12 - "
+    }
+  ]
 }
