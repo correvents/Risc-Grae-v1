@@ -1,6 +1,6 @@
 {
   "data": "2026-12-19",
-  "actualitzat": "2026-12-19T05:28:14.296Z",
+  "actualitzat": "2026-12-19T05:45:25.664Z",
   "resultats": [
     {
       "punt": {
@@ -12,17 +12,17 @@
       "avui": {
         "nivell": 2,
         "factors": [
-          "Pluja 25.0mm tarda"
+          "Pluja 25.1mm tarda"
         ],
         "dades": {
-          "tmaxMati": -1.4,
-          "precMati": 2.11,
-          "ventMaxMati": 8.8,
+          "tmaxMati": -1.3,
+          "precMati": 2.5700000000000003,
+          "ventMaxMati": 9,
           "wmoMati": 71,
           "tminTarda": -3.2,
           "tmaxTarda": -0.9,
-          "precTarda": 25,
-          "neuTarda": 1.2600000000000002,
+          "precTarda": 25.07,
+          "neuTarda": 1.23,
           "ventMaxTarda": 11.6,
           "ventMaxDirTarda": 300,
           "wmoTarda": 73,
@@ -61,16 +61,16 @@
       "avui": {
         "nivell": 1,
         "factors": [
-          "Pluja 10.3mm tarda"
+          "Pluja 10.4mm tarda"
         ],
         "dades": {
-          "tmaxMati": 2.2,
-          "precMati": 0.48,
-          "ventMaxMati": 11.5,
+          "tmaxMati": 2.3,
+          "precMati": 0.78,
+          "ventMaxMati": 12.4,
           "wmoMati": 51,
           "tminTarda": 1.9,
           "tmaxTarda": 3.3,
-          "precTarda": 10.299999999999999,
+          "precTarda": 10.399999999999999,
           "neuTarda": 0.14,
           "ventMaxTarda": 18.6,
           "ventMaxDirTarda": 139,
@@ -114,13 +114,13 @@
         ],
         "dades": {
           "tmaxMati": 1.9,
-          "precMati": 2.55,
-          "ventMaxMati": 18.1,
+          "precMati": 3.1,
+          "ventMaxMati": 15.5,
           "wmoMati": 71,
           "tminTarda": -0.9,
           "tmaxTarda": 1.8,
-          "precTarda": 26.400000000000002,
-          "neuTarda": 1.6800000000000002,
+          "precTarda": 26.35,
+          "neuTarda": 1.6600000000000001,
           "ventMaxTarda": 35.9,
           "ventMaxDirTarda": 283,
           "wmoTarda": 73,
@@ -162,9 +162,9 @@
           "Pluja 10.5mm tarda"
         ],
         "dades": {
-          "tmaxMati": -1.2,
-          "precMati": 0.08,
-          "ventMaxMati": 5,
+          "tmaxMati": -1.1,
+          "precMati": 0.1,
+          "ventMaxMati": 5.1,
           "wmoMati": 51,
           "tminTarda": -1.7,
           "tmaxTarda": 0,
@@ -211,13 +211,13 @@
           "Pluja 7.7mm tarda"
         ],
         "dades": {
-          "tmaxMati": 1.3,
+          "tmaxMati": 1.4,
           "precMati": 0,
-          "ventMaxMati": 15.8,
+          "ventMaxMati": 15.4,
           "wmoMati": 3,
           "tminTarda": -0.2,
           "tmaxTarda": 2.7,
-          "precTarda": 7.7,
+          "precTarda": 7.680000000000001,
           "neuTarda": 0.21,
           "ventMaxTarda": 23.9,
           "ventMaxDirTarda": 277,
@@ -255,13 +255,13 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": 3.6,
+          "tmaxMati": 3.8,
           "precMati": 0,
-          "ventMaxMati": 22.5,
+          "ventMaxMati": 20.9,
           "wmoMati": 51,
           "tminTarda": 1.6,
           "tmaxTarda": 4.4,
-          "precTarda": 4.1000000000000005,
+          "precTarda": 4.13,
           "neuTarda": 0,
           "ventMaxTarda": 11.4,
           "ventMaxDirTarda": 336,
@@ -299,9 +299,9 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": 4.6,
+          "tmaxMati": 4.5,
           "precMati": 0,
-          "ventMaxMati": 19.8,
+          "ventMaxMati": 19.1,
           "wmoMati": 0,
           "tminTarda": 1.4,
           "tmaxTarda": 5.1,
