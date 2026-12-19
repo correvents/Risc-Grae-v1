@@ -1,8 +1,8 @@
 {
   "data": "2026-12-19",
-  "actualitzat": "2026-12-19T13:14:53.104Z",
+  "actualitzat": "2026-12-19T13:45:25.175Z",
   "font": "ICGC - Institut Cartogràfic i Geològic de Catalunya",
-  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-18_cat.pdf",
+  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-19_cat.pdf",
   "zones": [
     {
       "nom": "Aran - Franja Nord Pallaresa",
@@ -12,21 +12,21 @@
       "cota_critica": "",
       "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "Capes febles persistents",
-      "distribucio_mantell": "Trobem neu nova a partir de 1.500 m, però el mantell encara és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2.200 m es mouen entre 20 i 30, cm, localment una mica més. Les nevades previstes de final del cap de setmana faran augmentar aquests gruixos generals.",
-      "tendencia": "Augmentarà el perill sensiblement per neu recent i plaques de vent de cara a dilluns. Evolució del grau de perill: EN ASCENS",
+      "distribucio_mantell": "Trobem neu nova a partir de 1.500 m, però el mantell encara és difícilment esquiable degut al poc gruix, tret de les obagues i d'amplis vessants herbosos i sectors acumulats. En general, els gruixos a 2.200 m es mouen entre 20 i 30, cm, localment una mica més. Les nevades de més de mig metre previstes faran que el gruix sigui més homogeni a tot el sector.",
+      "tendencia": "Seguiran les nevades i continuarà el perill per plaques de vent. Evolució del grau de perill: SENSE CANVIS o EN LLEU ASCENS",
       "problems": [
         {
-          "id_problema": 14478,
+          "id_problema": 14482,
           "id_zona": "1",
           "id_tipus_situacio": "2",
           "tipus_situacio": "Neu ventada",
           "origen": "1",
           "tendencia": "1",
-          "mida": "1",
+          "mida": "2",
           "priority": "1"
         },
         {
-          "id_problema": 14479,
+          "id_problema": 14480,
           "id_zona": "1",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -34,32 +34,64 @@
           "tendencia": "2",
           "mida": "1",
           "priority": "2"
+        },
+        {
+          "id_problema": 14483,
+          "id_zona": "1",
+          "id_tipus_situacio": "1",
+          "tipus_situacio": "Neu recent",
+          "origen": "1",
+          "tendencia": "2",
+          "mida": "2",
+          "priority": "3"
         }
       ]
     },
     {
       "nom": "Ribagorçana - Vall Fosca",
       "id_zona": "2",
-      "perill": "",
-      "perill_numeric": 0,
+      "perill": "MODERAT (2)",
+      "perill_numeric": 2,
       "cota_critica": "",
-      "situacio_primaria": "",
+      "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "",
-      "distribucio_mantell": "",
-      "tendencia": "",
-      "problems": []
+      "distribucio_mantell": "Les nevades previstes deixaran neu a cotes properes als 1.300 m. Actualment, trobem neu a partir dels 2.000 m a Nord i a partir dels 2.200 m\na Sud, amb poc gruix, en general, sent no esquiable enlloc. Els gruixos augmentaran a partir de dilluns, amb un mantell que serà més homogeni.",
+      "tendencia": "L'arribada de nous fronts, amb fort vent del Nord-oest, farà augmentar els problemes per plaques de vent a cotes elevades.",
+      "problems": [
+        {
+          "id_problema": 14485,
+          "id_zona": "2",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "1",
+          "tendencia": "1",
+          "mida": "1",
+          "priority": "1"
+        }
+      ]
     },
     {
       "nom": "Pallaresa",
       "id_zona": "3",
-      "perill": "",
-      "perill_numeric": 0,
+      "perill": "MODERAT (2)",
+      "perill_numeric": 2,
       "cota_critica": "",
-      "situacio_primaria": "",
+      "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "",
-      "distribucio_mantell": "",
-      "tendencia": "",
-      "problems": []
+      "distribucio_mantell": "Les nevades previstes deixaran neu a cotes properes als 1.300 m. Actualment, trobem neu a partir dels 1.700 m a Nord i a partir dels 2.200 m\na Sud, amb poc gruix, sent no esquiable enlloc. Els gruixos augmentaran a partir de dilluns, amb un mantell que serà més homogeni.",
+      "tendencia": "L'arribada de nous fronts, amb fort vent del Nord-oest, farà augmentar els problemes per plaques de vent a cotes elevades.",
+      "problems": [
+        {
+          "id_problema": 14484,
+          "id_zona": "3",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "1",
+          "tendencia": "1",
+          "mida": "1",
+          "priority": "1"
+        }
+      ]
     },
     {
       "nom": "Perafita-Puigpedrós",
@@ -76,26 +108,48 @@
     {
       "nom": "Vessant Nord Cadí-Moixeró",
       "id_zona": "5",
-      "perill": "",
-      "perill_numeric": 0,
+      "perill": "FEBLE (1)",
+      "perill_numeric": 1,
       "cota_critica": "",
-      "situacio_primaria": "",
+      "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "",
-      "distribucio_mantell": "",
-      "tendencia": "",
-      "problems": []
+      "distribucio_mantell": "Les nevades previstes deixaran neu a cotes properes als 1.300 m. Actualment, trobem neu a partir dels 1.400 m a Nord, amb poc gruix, sent no esquiable enlloc, excepte a alguna fondalada amb sobreacumulacions.",
+      "tendencia": "L'arribada de nous fronts, amb fort vent del Nord-oest, mantindran els problemes per plaques de vent a cotes elevades. Perill EN ASCENS.",
+      "problems": [
+        {
+          "id_problema": 14486,
+          "id_zona": "5",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "1",
+          "tendencia": "1",
+          "mida": "1",
+          "priority": "1"
+        }
+      ]
     },
     {
       "nom": "Prepirineu",
       "id_zona": "6",
-      "perill": "",
-      "perill_numeric": 0,
+      "perill": "FEBLE (1)",
+      "perill_numeric": 1,
       "cota_critica": "",
-      "situacio_primaria": "",
+      "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "",
-      "distribucio_mantell": "",
-      "tendencia": "",
-      "problems": []
+      "distribucio_mantell": "Les nevades previstes deixaran neu a cotes properes als 1.500 m. Actualment, trobem neu a partir dels 2.000 m a Nord i a partir dels 2.200 m\na Sud, amb poc gruix, sent no esquiable enlloc.",
+      "tendencia": "L'arribada de nous fronts, amb fort vent del Nord-oest, farà augmentar els problemes per plaques de vent a cotes elevades. Perill EN ASCENS.",
+      "problems": [
+        {
+          "id_problema": 14487,
+          "id_zona": "6",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "1",
+          "tendencia": "1",
+          "mida": "1",
+          "priority": "1"
+        }
+      ]
     },
     {
       "nom": "Ter-Freser",
