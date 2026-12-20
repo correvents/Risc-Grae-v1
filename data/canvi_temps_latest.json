@@ -1,6 +1,6 @@
 {
   "data": "2026-12-20",
-  "actualitzat": "2026-12-20T14:16:09.158Z",
+  "actualitzat": "2026-12-20T19:20:28.038Z",
   "resultats": [
     {
       "punt": {
@@ -17,32 +17,32 @@
           "precMati": 2.1,
           "ventMaxMati": 7.2,
           "wmoMati": 73,
-          "tminTarda": -5.4,
-          "tmaxTarda": -3.8,
-          "precTarda": 3.5500000000000003,
-          "neuTarda": 1.87,
+          "tminTarda": -5.5,
+          "tmaxTarda": -4.3,
+          "precTarda": 2.6,
+          "neuTarda": 1.47,
           "ventMaxTarda": 15.8,
           "ventMaxDirTarda": 339,
-          "wmoTarda": 75,
-          "avg30d": 0.05625000000000013
+          "wmoTarda": 73,
+          "avg30d": 0.06250000000000014
         }
       },
       "dema": {
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -5.4,
+          "tmaxMati": -5.7,
           "precMati": 0,
-          "ventMaxMati": 18.9,
+          "ventMaxMati": 21.8,
           "wmoMati": 3,
-          "tminTarda": -5.5,
-          "tmaxTarda": -3.7,
+          "tminTarda": -5.6,
+          "tmaxTarda": -3.5,
           "precTarda": 0,
           "neuTarda": 0,
-          "ventMaxTarda": 16.5,
-          "ventMaxDirTarda": 11,
+          "ventMaxTarda": 17.9,
+          "ventMaxDirTarda": 9,
           "wmoTarda": 3,
-          "avg30d": 0.05625000000000013
+          "avg30d": 0.06250000000000014
         }
       }
     },
@@ -64,32 +64,32 @@
           "precMati": 4.9,
           "ventMaxMati": 10.3,
           "wmoMati": 75,
-          "tminTarda": -1.7,
+          "tminTarda": -1.9,
           "tmaxTarda": -0.7,
-          "precTarda": 12.05,
-          "neuTarda": 4.640000000000001,
+          "precTarda": 12.1,
+          "neuTarda": 5.040000000000001,
           "ventMaxTarda": 8,
           "ventMaxDirTarda": 54,
           "wmoTarda": 75,
-          "avg30d": 5.615624999999999
+          "avg30d": 5.599999999999999
         }
       },
       "dema": {
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -2.2,
-          "precMati": 1.7000000000000002,
-          "ventMaxMati": 26.5,
+          "tmaxMati": -2.4,
+          "precMati": 1.2,
+          "ventMaxMati": 28.7,
           "wmoMati": 73,
-          "tminTarda": -1.5,
+          "tminTarda": -1.7,
           "tmaxTarda": -0.7,
-          "precTarda": 1.2000000000000002,
-          "neuTarda": 0.9800000000000002,
-          "ventMaxTarda": 12.6,
-          "ventMaxDirTarda": 358,
+          "precTarda": 0.7999999999999999,
+          "neuTarda": 0.7000000000000002,
+          "ventMaxTarda": 13.7,
+          "ventMaxDirTarda": 360,
           "wmoTarda": 73,
-          "avg30d": 5.615624999999999
+          "avg30d": 5.599999999999999
         }
       }
     },
@@ -104,39 +104,39 @@
         "nivell": 2,
         "factors": [
           "Neu a 2072m",
-          "Pluja 10.4mm tarda"
+          "Pluja 9.0mm tarda"
         ],
         "dades": {
           "tmaxMati": -2.3,
           "precMati": 4.4,
           "ventMaxMati": 13.6,
           "wmoMati": 73,
-          "tminTarda": -2.8,
+          "tminTarda": -3,
           "tmaxTarda": -1.8,
-          "precTarda": 10.45,
-          "neuTarda": 4.9399999999999995,
-          "ventMaxTarda": 18.2,
-          "ventMaxDirTarda": 8,
+          "precTarda": 9,
+          "neuTarda": 4.970000000000001,
+          "ventMaxTarda": 14.8,
+          "ventMaxDirTarda": 356,
           "wmoTarda": 75,
-          "avg30d": 3.5749999999999997
+          "avg30d": 3.5812499999999994
         }
       },
       "dema": {
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -3.8,
-          "precMati": 0.4,
-          "ventMaxMati": 37.1,
+          "tmaxMati": -4,
+          "precMati": 0.30000000000000004,
+          "ventMaxMati": 37.6,
           "wmoMati": 3,
-          "tminTarda": -3.6,
-          "tmaxTarda": -1.8,
-          "precTarda": 1.0000000000000002,
+          "tminTarda": -3.7,
+          "tmaxTarda": -1.7,
+          "precTarda": 0.6000000000000001,
           "neuTarda": 0,
-          "ventMaxTarda": 24.3,
-          "ventMaxDirTarda": 353,
+          "ventMaxTarda": 28.4,
+          "ventMaxDirTarda": 351,
           "wmoTarda": 3,
-          "avg30d": 3.5749999999999997
+          "avg30d": 3.5812499999999994
         }
       }
     },
@@ -155,32 +155,32 @@
           "precMati": 3.7,
           "ventMaxMati": 11.9,
           "wmoMati": 75,
-          "tminTarda": -4.3,
-          "tmaxTarda": -2.1,
-          "precTarda": 3.03,
-          "neuTarda": 1.07,
-          "ventMaxTarda": 14.8,
-          "ventMaxDirTarda": 342,
-          "wmoTarda": 73,
-          "avg30d": 2.7500000000000004
+          "tminTarda": -4.5,
+          "tmaxTarda": -2.2,
+          "precTarda": 2.3999999999999995,
+          "neuTarda": 0.84,
+          "ventMaxTarda": 11,
+          "ventMaxDirTarda": 349,
+          "wmoTarda": 75,
+          "avg30d": 2.7562500000000005
         }
       },
       "dema": {
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -3.3,
+          "tmaxMati": -3.6,
           "precMati": 0,
-          "ventMaxMati": 17.9,
+          "ventMaxMati": 18.3,
           "wmoMati": 3,
-          "tminTarda": -3.6,
-          "tmaxTarda": -2.2,
+          "tminTarda": -3.4,
+          "tmaxTarda": -2.3,
           "precTarda": 0,
           "neuTarda": 0.07,
-          "ventMaxTarda": 15.1,
-          "ventMaxDirTarda": 327,
+          "ventMaxTarda": 13,
+          "ventMaxDirTarda": 326,
           "wmoTarda": 71,
-          "avg30d": 2.7500000000000004
+          "avg30d": 2.7562500000000005
         }
       }
     },
@@ -200,31 +200,31 @@
           "ventMaxMati": 21,
           "wmoMati": 3,
           "tminTarda": -2.3,
-          "tmaxTarda": -0.7,
+          "tmaxTarda": -0.6,
           "precTarda": 0,
           "neuTarda": 0,
-          "ventMaxTarda": 15.7,
-          "ventMaxDirTarda": 269,
+          "ventMaxTarda": 14.3,
+          "ventMaxDirTarda": 288,
           "wmoTarda": 3,
-          "avg30d": 5.331250000000001
+          "avg30d": 5.325000000000001
         }
       },
       "dema": {
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -2.8,
+          "tmaxMati": -2.9,
           "precMati": 0,
-          "ventMaxMati": 23.7,
+          "ventMaxMati": 20.6,
           "wmoMati": 1,
-          "tminTarda": -2.5,
-          "tmaxTarda": -1.4,
+          "tminTarda": -2.8,
+          "tmaxTarda": -1.8,
           "precTarda": 0,
           "neuTarda": 0,
-          "ventMaxTarda": 18.2,
-          "ventMaxDirTarda": 342,
+          "ventMaxTarda": 21.8,
+          "ventMaxDirTarda": 351,
           "wmoTarda": 3,
-          "avg30d": 5.331250000000001
+          "avg30d": 5.325000000000001
         }
       }
     },
@@ -235,8 +235,42 @@
         "lon": 2.148,
         "alt": 1967
       },
-      "avui": null,
-      "dema": null
+      "avui": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": -0.8,
+          "precMati": 0,
+          "ventMaxMati": 17.8,
+          "wmoMati": 3,
+          "tminTarda": -1.9,
+          "tmaxTarda": 0.2,
+          "precTarda": 0.2,
+          "neuTarda": 0.14,
+          "ventMaxTarda": 24.6,
+          "ventMaxDirTarda": 342,
+          "wmoTarda": 71,
+          "avg30d": 5.531250000000001
+        }
+      },
+      "dema": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": -0.7,
+          "precMati": 0,
+          "ventMaxMati": 43.1,
+          "wmoMati": 0,
+          "tminTarda": -0.9,
+          "tmaxTarda": -0.5,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 20.1,
+          "ventMaxDirTarda": 303,
+          "wmoTarda": 3,
+          "avg30d": 5.531250000000001
+        }
+      }
     },
     {
       "punt": {
@@ -253,32 +287,32 @@
           "precMati": 0,
           "ventMaxMati": 8.2,
           "wmoMati": 3,
-          "tminTarda": -1.2,
+          "tminTarda": -1.8,
           "tmaxTarda": 0.6,
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 23,
           "ventMaxDirTarda": 320,
           "wmoTarda": 3,
-          "avg30d": 5.106249999999998
+          "avg30d": 5.109374999999998
         }
       },
       "dema": {
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": -0.8,
+          "tmaxMati": -0.7,
           "precMati": 0,
-          "ventMaxMati": 38.2,
+          "ventMaxMati": 36.8,
           "wmoMati": 0,
-          "tminTarda": -0.8,
-          "tmaxTarda": 0.2,
+          "tminTarda": -0.9,
+          "tmaxTarda": -0.2,
           "precTarda": 0,
           "neuTarda": 0,
-          "ventMaxTarda": 13.6,
-          "ventMaxDirTarda": 302,
+          "ventMaxTarda": 13.8,
+          "ventMaxDirTarda": 303,
           "wmoTarda": 3,
-          "avg30d": 5.106249999999998
+          "avg30d": 5.109374999999998
         }
       }
     }
