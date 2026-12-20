@@ -1,20 +1,6 @@
 {
-  "actualitzat": "2026-12-20T13:45:23.956Z",
+  "actualitzat": "2026-12-20T14:16:05.497Z",
   "plans": [
-    {
-      "plaicona": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_NEUCAT.png"
-      },
-      "plaacronim": "NEUCAT",
-      "planom": "NEUCAT",
-      "plafase": "PREALERTA",
-      "plaactivat": "NO",
-      "fasedatahora": "19/12/2026 11:18",
-      "comunicatpdf": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129641_ACTUALITZACIO--NOACTIVAT_NEUCAT_202612191947.pdf"
-      },
-      "descripcio": "SMP Neu (Perill 1/6) Dia 20 i 21/12 - "
-    },
     {
       "plaicona": {
         "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT_VENT.png"
@@ -28,6 +14,20 @@
         "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129638_ACTUALITZACIO--ACTIVAT_VENTCAT_202612201215.pdf"
       },
       "descripcio": "SMP Vent "
+    },
+    {
+      "plaicona": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_NEUCAT.png"
+      },
+      "plaacronim": "NEUCAT",
+      "planom": "NEUCAT",
+      "plafase": "PREALERTA",
+      "plaactivat": "NO",
+      "fasedatahora": "19/12/2026 11:18",
+      "comunicatpdf": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129641_ACTUALITZACIO--NOACTIVAT_NEUCAT_202612191947.pdf"
+      },
+      "descripcio": "SMP Neu (Perill 1/6) Dia 20 i 21/12 - "
     }
   ]
 }
