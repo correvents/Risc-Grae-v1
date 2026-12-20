@@ -1,20 +1,6 @@
 {
-  "actualitzat": "2026-12-20T13:20:03.856Z",
+  "actualitzat": "2026-12-20T13:45:23.956Z",
   "plans": [
-    {
-      "plaicona": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT_VENT.png"
-      },
-      "plaacronim": "VENTCAT",
-      "planom": "Pla Especial d'Emergències per Risc de Vent a Catalunya",
-      "plafase": "ALERTA",
-      "plaactivat": "SI",
-      "fasedatahora": "19/12/2026 11:06",
-      "comunicatpdf": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129638_ACTUALITZACIO--ACTIVAT_VENTCAT_202612201215.pdf"
-      },
-      "descripcio": "SMP Vent "
-    },
     {
       "plaicona": {
         "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_NEUCAT.png"
@@ -28,6 +14,20 @@
         "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129641_ACTUALITZACIO--NOACTIVAT_NEUCAT_202612191947.pdf"
       },
       "descripcio": "SMP Neu (Perill 1/6) Dia 20 i 21/12 - "
+    },
+    {
+      "plaicona": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT_VENT.png"
+      },
+      "plaacronim": "VENTCAT",
+      "planom": "Pla Especial d'Emergències per Risc de Vent a Catalunya",
+      "plafase": "ALERTA",
+      "plaactivat": "SI",
+      "fasedatahora": "19/12/2026 11:06",
+      "comunicatpdf": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129638_ACTUALITZACIO--ACTIVAT_VENTCAT_202612201215.pdf"
+      },
+      "descripcio": "SMP Vent "
     }
   ]
 }
