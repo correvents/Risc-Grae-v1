@@ -1,5 +1,5 @@
 {
-  "dataConsulta": "2026-12-19T19:30:20.873Z",
+  "dataConsulta": "2026-12-20T05:19:12.195Z",
   "avisos": [
     {
       "meteor": "Vent",
@@ -2505,6 +2505,104 @@
     },
     {
       "meteor": "Neu",
+      "estat": "Ampliat",
+      "dataInici": "2026-12-20T12:00Z",
+      "dataFi": "2026-12-21T11:59Z",
+      "dataEmisio": "2026-12-19T09:18Z",
+      "comentari": "La cota de neu començarà a 1.400 m, a la tarda se situarà al voltant dels 1.200 m i acabarà baixant fins a 900 m al final del dia. El llindar d’avís a l'Alta Ribagorça i al Pallars Sobirà és possible que se superi a l'extrem nord de la comarca. A cotes altes es podran superar els 30 cm de neu nova durant tot l'episodi. ",
+      "dies": [
+        {
+          "dia": "2026-12-20",
+          "afectacions": [
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-21",
+          "afectacions": [
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Neu",
       "estat": "Vigent",
       "dataInici": "2026-12-20T12:00Z",
       "dataFi": "2026-12-21T11:59Z",
@@ -2595,6 +2693,224 @@
               "periodes": [
                 "00-06",
                 "06-12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Neu",
+      "estat": "Ampliat",
+      "dataInici": "2026-12-20T12:00Z",
+      "dataFi": "2026-12-21T11:59Z",
+      "dataEmisio": "2026-12-18T16:59Z",
+      "comentari": "La cota de neu començarà a 1.400 m, a la tarda se situarà al voltant dels 1.200 m i acabarà baixant fins a 1.000 m al final del dia. El llindar d’avís a l'Alta Ribagorça i al Pallars Sobirà és possible que se superi a l'extrem nord de la comarca. A cotes altes es podran superar els 30 cm de neu nova durant tot l'episodi. ",
+      "dies": [
+        {
+          "dia": "2026-12-20",
+          "afectacions": [
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-21",
+          "afectacions": [
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Neu",
+      "estat": "Ampliat",
+      "dataInici": "2026-12-20T12:00Z",
+      "dataFi": "2026-12-21T05:59Z",
+      "dataEmisio": "2026-12-18T09:31Z",
+      "comentari": "La cota de neu començarà a 1400 m, a la tarda se situarà al voltant dels 1200 m i acabarà baixant fins a 1000 m al final del dia. L'episodi s'allargarà fins a la nit de dimarts. A cotes altes es podran superar els 30 cm de neu nova. El llindar d’avís a l'Alta Ribagorça, al Pallars Sobirà i al Pallars Jussà se superarà a l'extrem nord de la comarca.",
+      "dies": [
+        {
+          "dia": "2026-12-20",
+          "afectacions": [
+            {
+              "zona": "Pirineu Central",
+              "comarca": 25,
+              "comarcaNom": "Pallars Jussà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-21",
+          "afectacions": [
+            {
+              "zona": "Pirineu Central",
+              "comarca": 25,
+              "comarcaNom": "Pallars Jussà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06"
               ]
             }
           ]
