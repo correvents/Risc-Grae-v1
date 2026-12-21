@@ -1,5 +1,5 @@
 {
-  "dataConsulta": "2026-12-20T19:30:18.221Z",
+  "dataConsulta": "2026-12-21T05:45:19.927Z",
   "avisos": [
     {
       "meteor": "Vent",
@@ -3859,6 +3859,76 @@
               "llindar": "gruix > 20 cm a cotes > 1400 metres",
               "periodes": [
                 "00-06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Estat de la mar",
+      "estat": "Vigent",
+      "dataInici": "2026-12-22T18:00Z",
+      "dataFi": "2026-12-23T11:59Z",
+      "dataEmisio": "2026-12-20T17:07Z",
+      "comentari": "El llindar d'avís es podrà superar al nord del cap de Creus i al cap de Begur. La direcció d'onatge predominant serà del nord. Hi haurà mar de fons del nord. ",
+      "dies": [
+        {
+          "dia": "2026-12-22",
+          "afectacions": [
+            {
+              "zona": "Comarca 98",
+              "comarca": 98,
+              "comarcaNom": "Comarca 98",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-23",
+          "afectacions": [
+            {
+              "zona": "Comarca 98",
+              "comarca": 98,
+              "comarcaNom": "Comarca 98",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "00-06",
+                "06-12"
               ]
             }
           ]

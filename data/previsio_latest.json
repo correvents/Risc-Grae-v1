@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-20T19:20:20.105Z",
+  "dataConsulta": "2026-12-21T05:45:21.276Z",
   "avui": {
-    "data": "2026-12-20",
-    "variables": {
-      "estatDelCel": "Al llarg del dia circularan bandes de núvols alts i mitjans que deixaran el cel intermitentment mig o molt ennuvolat. \nD'altra banda, al vessant nord del Pirineu el cel es mantindrà cobert durant tota la jornada. A la resta de la serralada estarà entre mig i molt ennuvolat.\n",
-      "precipitacions": "S'espera precipitació a la cara nord del Pirineu, continuada i d'intensitat entre feble i moderada, així com a la resta de l'extrem nord del Pirineu occidental. \nLa cota de neu se situarà entorn dels 1.000 metres, lleugerament més alta fins al vespre. S'esperen quantitats de pluja entre poc abundants i abundants a l'extrem nord del Pirineu, sobretot a la cara nord, on s'esperen gruixos de neu que superin els 20 cm per sobre dels 1.400 metres entre diumenge i dilluns, i superiors als 30 cm a les cotes més altes.\n",
-      "temperatures": "La temperatura serà més baixa en general.",
-      "visibilitat": "La visibilitat serà entre bona i excel·lent. Malgrat això, al vessant nord del Pirineu serà dolenta, i a la resta de l'extrem nord de la serralada serà entre regular i dolenta.",
-      "vent": "Vent de component oest entre fluix i moderat amb cops forts, puntualment molt forts al litoral i prelitoral sud i central, així com a cotes altes del Pirineu al final del dia. Independentment, a l'extrem nord-est serà fluix i de direcció variable, excepte a l'extrem nord del litoral, on al final del dia entrarà mestral o tramuntana moderada amb cops forts o molt forts. "
-    }
-  },
-  "dema": {
     "data": "2026-12-21",
     "variables": {
       "estatDelCel": "Al vessant nord del Pirineu, el cel romandrà cobert durant tota la jornada, mentre que a la resta de l'extrem nord del Pirineu estarà mig ennuvolat al matí. A la resta del territori, predominarà l'ambient assolellat fins al migdia, si bé hi haurà estrats baixos a punts del prelitoral sud i del nord de la depressió Central. A la tarda, la nuvolositat augmentarà d'oest a est fins a deixar el cel molt ennuvolat en general.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura serà lleugerament més baixa, tant la mínima com la màxima. ",
       "visibilitat": "La visibilitat serà dolenta durant tota la jornada al vessant nord del Pirineu i a les zones properes. A la resta del territori serà bona o excel·lent, si bé fins a mig matí alguns bancs de boira en reduiran la visibilitat al nord de la depressió Central.",
       "vent": "Al llarg del dia bufarà vent de components nord i oest, d'intensitat moderada i amb cops forts o molt forts durant el matí al terç sud, a l'extrem nord de l'Empordà i al Pirineu. A la resta, bufarà entre fluix i moderat amb alguns cops forts, tret del nord de la depressió Central i de l'interior del nord-est, on serà fluix i de direcció variable."
+    }
+  },
+  "dema": {
+    "data": "2026-12-22",
+    "variables": {
+      "estatDelCel": "Cel cobert o molt ennuvolat a la cara nord del Pirineu al llarg del dia, i entre molt ennuvolat i cobert a la resta de la serralada durant el matí. Al quadrant nord-est, i a la zona dels Ports, el cel estarà molt ennuvolat o cobert durant el matí minvant la nuvolositat a la tarda quan el cel romandrà serè o poc ennuvolat. A la resta de Catalunya el cel estarà entre poc i mig ennuvolat per intervals de núvols mitjans fins a migdia. A partir d'aleshores, tendirà a quedar serè o poc ennuvolat. ",
+      "precipitacions": "S'espera precipitació continuada i d'intensitat entre feble i moderada a l'extrem nord del Pirineu, sobretot al vessant nord de la serralada. A més, fins a mig matí també se n'espera a altres indrets de la serralada, com també fins a migdia a punts del quadrant nord-est i de l'interior del terç sud, en especial de matinada quan també podrà arribar a altres indrets del terç oest. Serà d'intensitat feble o localment moderada. \nAl Pirineu, la cota de neu baixarà al llarg del dia. Se situarà al voltant dels 1.600 metres de matinada i entorn dels 1.000 metres a partir de migdia. A partir del vespre la precipitació serà en forma de neu a qualsevol cota. S'acumularan quantitats entre minses i poc abundants. Al vessant nord del Pirineu, els gruixos de neu seran molt abundants (entre 10 i 40 cm), abundants a la resta de l'extrem nord (entre 5 i 10 cm) i minsos a la resta del sector (fins a 2 cm). ",
+      "temperatures": "Temperatura mínima lleugerament més baixa. La màxima serà similar, o lleugerament més baixa a l'extrem nord-est i al terç sud.",
+      "visibilitat": "La visibilitat serà dolenta a l'extrem nord del Pirineu durant tota la jornada, sobretot al vessant nord del Pirineu. A la resta del territori serà bona o excel·lent, localment regular fins a mig matí a punts del quadrant nord-est i de la resta del Pirineu. ",
+      "vent": "Vent de component nord i oest entre fluix i moderat, amb cops forts a Ponent i a la meitat sud del territori. A la meitat sud del litoral i prelitoral, a l'Empordà i als cims del Pirineu i Prepirineu hi haurà cops forts i puntualment molt forts. Independentment, a l'interior del quadrant nord-est, al nord del litoral central i al sud de la Costa Brava serà fluix i de direcció variable, amb predomini del component sud al centre del dia. "
     }
   }
 }
