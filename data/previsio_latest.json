@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-21T19:20:20.694Z",
+  "dataConsulta": "2026-12-22T05:45:23.212Z",
   "avui": {
-    "data": "2026-12-21",
-    "variables": {
-      "estatDelCel": "Al vessant nord del Pirineu, el cel romandrà cobert durant tota la jornada. A la resta del territori, la nuvolositat augmentarà d'oest a est fins a deixar el cel molt ennuvolat en general al final de la jornada.",
-      "precipitacions": "Al vessant nord del Pirineu precipitarà durant tota la jornada, amb una intensitat feble o localment moderada. Puntualment, la precipitació podrà afectar altres sectors de l'extrem nord del Pirineu, de forma feble. \nLa cota de neu pujarà fins a 1.500 metres al final del dia.\nS'acumularan quantitats entre minses i poc abundants, si bé al vessant nord del Pirineu seran abundants, especialment a les cotes altes.",
-      "temperatures": "La temperatura màxima serà lleugerament més baixa. ",
-      "visibilitat": "La visibilitat serà dolenta durant tota la jornada al vessant nord del Pirineu i a les zones properes. A la resta del territori serà bona o excel·lent.",
-      "vent": "Al llarg del dia bufarà vent de components nord i oest, d'intensitat moderada i amb cops forts. A la resta, bufarà entre fluix i moderat amb alguns cops forts, tret del nord de la depressió Central i de l'interior del nord-est, on serà fluix i de direcció variable."
-    }
-  },
-  "dema": {
     "data": "2026-12-22",
     "variables": {
       "estatDelCel": "Cel cobert o molt ennuvolat a la cara nord del Pirineu al llarg del dia, i entre molt ennuvolat i cobert a la resta de la serralada durant el matí. Al quadrant nord-est, i al terç sud, el cel estarà molt ennuvolat o cobert durant el matí, minvant la nuvolositat a la tarda quan el cel romandrà serè o poc ennuvolat. A la resta de Catalunya el cel estarà entre poc i mig ennuvolat per intervals de núvols mitjans fins a migdia. A partir d'aleshores, tendirà a quedar serè o poc ennuvolat. ",
@@ -18,6 +8,16 @@
       "temperatures": "Temperatura mínima lleugerament més baixa. La màxima serà similar, o lleugerament més baixa a l'extrem nord-est i al terç sud.",
       "visibilitat": "La visibilitat serà dolenta a l'extrem nord del Pirineu durant tota la jornada, sobretot al vessant nord del Pirineu. A la resta del territori serà bona o excel·lent, localment regular fins a mig matí a punts del quadrant nord-est i de la resta del Pirineu. Al Pirineu hi haurà torb, que farà disminuir la visibilitat.",
       "vent": "Vent de component nord i oest entre fluix i moderat, amb cops forts a Ponent i a la meitat sud del país. A la meitat sud del litoral i prelitoral hi haurà cops forts, a l'Empordà i als cims del Pirineu i Prepirineu hi haurà cops molt forts. Independentment, a l'interior del quadrant nord-est, al nord del litoral central i al sud de la Costa Brava serà fluix i de direcció variable, amb predomini del component sud al centre del dia. Al Pirineu el vent aixcarà la neu i es donarà el fenomen del torb."
+    }
+  },
+  "dema": {
+    "data": "2026-12-23",
+    "variables": {
+      "estatDelCel": "Cel serè o poc ennuvolat pel pas d'alguns núvols alts. Malgrat això, durant la matinada i primeres hores del matí el cel romandrà entre mig i molt ennuvolat al vessant nord, als Ports i a punts del quadrant nord-est.  ",
+      "precipitacions": "Durant les primeres hores de la matinada s'espera precipitació feble al vessant nord del Pirineu. Serà d'intensitat feble i acumularà quantitats minses o poc abundants. La cota de neu se situarà als 800 metres.",
+      "temperatures": "La temperatura mínima serà més baixa. Per la seva banda, la temperatura màxima serà lleugerament més alta al litoral i a la vall de l'Ebre i semblant o lleugerament més baixa a la resta del país. ",
+      "visibilitat": "La visibilitat serà entre bona i excel·lent, excepte al vessant nord del Pirineu on serà regular de matinada.",
+      "vent": "Vent de component nord i oest entre fluix i moderat, en general. A la meitat sud del litoral i prelitoral, a l'Empordà i als cims del Pirineu i Prepirineu hi haurà cops molt forts, sobretot la primera meitat del dia. Independentment, a l'interior del quadrant nord-est, al nord del litoral central i al sud de la Costa Brava serà fluix i de direcció variable, amb predomini del component sud al centre del dia. "
     }
   }
 }
