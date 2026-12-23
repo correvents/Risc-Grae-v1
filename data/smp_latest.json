@@ -1,5 +1,5 @@
 {
-  "dataConsulta": "2026-12-23T14:51:08.241Z",
+  "dataConsulta": "2026-12-23T19:20:17.910Z",
   "avisos": [
     {
       "meteor": "Vent",
@@ -3420,6 +3420,110 @@
     {
       "meteor": "Estat de la mar",
       "estat": "Ampliat",
+      "dataInici": "2026-12-23T06:00Z",
+      "dataFi": "2026-12-24T05:59Z",
+      "dataEmisio": "2026-12-23T08:27Z",
+      "comentari": "El llindar d'avís es podrà superar sobretot al nord del cap de Creus i al cap de Begur. La direcció d'onatge predominant serà del nord. Hi haurà mar de fons del nord. ",
+      "dies": [
+        {
+          "dia": "2026-12-23",
+          "afectacions": [
+            {
+              "zona": "Comarca 98",
+              "comarca": 98,
+              "comarcaNom": "Comarca 98",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 3,
+              "probabilitat": "Molt probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "06-12",
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-24",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "00-06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Estat de la mar",
+      "estat": "Vigent",
+      "dataInici": "2026-12-23T18:00Z",
+      "dataFi": "2026-12-24T05:59Z",
+      "dataEmisio": "2026-12-23T16:43Z",
+      "comentari": "El llindar d'avís és probable que se superi al nord del cap de Creus. La direcció d'onatge predominant serà del nord. Hi haurà mar de fons del nord. ",
+      "dies": [
+        {
+          "dia": "2026-12-23",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-24",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "00-06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Estat de la mar",
+      "estat": "Ampliat",
       "dataInici": "2026-12-22T18:00Z",
       "dataFi": "2026-12-24T05:59Z",
       "dataEmisio": "2026-12-22T16:58Z",
@@ -3515,66 +3619,6 @@
                 "00-06"
               ]
             },
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "00-06"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "meteor": "Estat de la mar",
-      "estat": "Vigent",
-      "dataInici": "2026-12-23T06:00Z",
-      "dataFi": "2026-12-24T05:59Z",
-      "dataEmisio": "2026-12-23T08:27Z",
-      "comentari": "El llindar d'avís es podrà superar sobretot al nord del cap de Creus i al cap de Begur. La direcció d'onatge predominant serà del nord. Hi haurà mar de fons del nord. ",
-      "dies": [
-        {
-          "dia": "2026-12-23",
-          "afectacions": [
-            {
-              "zona": "Comarca 98",
-              "comarca": 98,
-              "comarcaNom": "Comarca 98",
-              "nivell": "Groc",
-              "grauPerill": 3,
-              "probabilitat": "Molt probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "06-12",
-                "12-18",
-                "18-00"
-              ]
-            },
-            {
-              "zona": "Comarca 99",
-              "comarca": 99,
-              "comarcaNom": "Comarca 99",
-              "nivell": "Groc",
-              "grauPerill": 3,
-              "probabilitat": "Molt probable",
-              "llindar": "Onades > 2.50 metres (maregassa)",
-              "periodes": [
-                "06-12",
-                "12-18",
-                "18-00"
-              ]
-            }
-          ]
-        },
-        {
-          "dia": "2026-12-24",
-          "afectacions": [
             {
               "zona": "Comarca 99",
               "comarca": 99,
