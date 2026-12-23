@@ -1,8 +1,8 @@
 {
   "data": "2026-12-23",
-  "actualitzat": "2026-12-23T13:45:28.429Z",
+  "actualitzat": "2026-12-23T14:15:59.178Z",
   "font": "ICGC - Institut Cartogràfic i Geològic de Catalunya",
-  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-22_cat.pdf",
+  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-23_cat.pdf",
   "zones": [
     {
       "nom": "Aran - Franja Nord Pallaresa",
@@ -12,11 +12,11 @@
       "cota_critica": "",
       "situacio_primaria": "Neu ventada",
       "situacio_secundaria": "Capes febles persistents",
-      "distribucio_mantell": "Trobem neu a terra a partir d'uns 1.100 m. En general, els gruixos a 2.200 m es mouen entre els 40 i els 60 cm, amb sobreacumulacions més destacades a causa del vent. Les darreres nevades i les previstes fan que el gruix sigui homogeni al sector.",
-      "tendencia": "Les plaques de vent tendiran a assentar i els problemes de placa quedaran restringits a terreny obac. Podran prendre protagonisme els lliscaments basals i les purgues humides. Perill EN LLEU DESCENS. ",
+      "distribucio_mantell": "Trobem neu a terra a partir d'uns 1.100 m. En general, els gruixos a 2.200 m es mouen entre els 50 i els 70 cm, amb sobreacumulacions més destacades a causa del vent. Les darreres nevades i les previstes fan que el gruix sigui homogeni al sector.",
+      "tendencia": "Les plaques de vent aniran perdent protagonisme, al temps que podrà incrementar-se el nombre de lliscaments basals i les allaus superficials de neu humida. Perill ESTACIONARI",
       "problems": [
         {
-          "id_problema": 14513,
+          "id_problema": 14514,
           "id_zona": "1",
           "id_tipus_situacio": "2",
           "tipus_situacio": "Neu ventada",
@@ -26,7 +26,7 @@
           "priority": "1"
         },
         {
-          "id_problema": 14510,
+          "id_problema": 14515,
           "id_zona": "1",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -43,29 +43,29 @@
       "perill": "MODERAT (2)",
       "perill_numeric": 2,
       "cota_critica": "",
-      "situacio_primaria": "Neu ventada",
-      "situacio_secundaria": "Capes febles persistents",
+      "situacio_primaria": "Capes febles persistents",
+      "situacio_secundaria": "Neu ventada",
       "distribucio_mantell": "Actualment, trobem neu a partir de fons de vall, amb més continuitat a partir dels 1.800 m. El mantell és difícilment esquiable a causa de la distribució irregular de la neu i de les deflacions generades pel vent, i els gruixos són deficitaris per l'època de l'any. ",
       "tendencia": "El mantell anirà assentant al terreny més assolellat, però encara podrem generar desencadenaments a terreny obac. Perill EN LLEU DESCENS. ",
       "problems": [
         {
-          "id_problema": 14507,
-          "id_zona": "2",
-          "id_tipus_situacio": "2",
-          "tipus_situacio": "Neu ventada",
-          "origen": "2",
-          "tendencia": "3",
-          "mida": "1",
-          "priority": "1"
-        },
-        {
-          "id_problema": 14506,
+          "id_problema": 14517,
           "id_zona": "2",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
           "origen": "2",
           "tendencia": "2",
           "mida": "2",
+          "priority": "1"
+        },
+        {
+          "id_problema": 14516,
+          "id_zona": "2",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "2",
+          "tendencia": "3",
+          "mida": "1",
           "priority": "2"
         }
       ]
@@ -76,29 +76,29 @@
       "perill": "MODERAT (2)",
       "perill_numeric": 2,
       "cota_critica": "",
-      "situacio_primaria": "Neu ventada",
-      "situacio_secundaria": "Capes febles persistents",
+      "situacio_primaria": "Capes febles persistents",
+      "situacio_secundaria": "Neu ventada",
       "distribucio_mantell": "Actualment, trobem neu a partir de fons de vall, amb més continuitat a partir dels 1.800 m. El mantell és difícilment esquiable a causa de la distribució irregular de la neu i de les deflacions generades pel vent, i els gruixos són deficitaris per l'època de l'any. ",
       "tendencia": "El mantell anirà assentant al terreny més assolellat, però encara podrem generar desencadenaments a terreny obac. Perill EN LLEU DESCENS. ",
       "problems": [
         {
-          "id_problema": 14504,
-          "id_zona": "3",
-          "id_tipus_situacio": "2",
-          "tipus_situacio": "Neu ventada",
-          "origen": "2",
-          "tendencia": "3",
-          "mida": "1",
-          "priority": "1"
-        },
-        {
-          "id_problema": 14505,
+          "id_problema": 14518,
           "id_zona": "3",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
           "origen": "2",
           "tendencia": "2",
           "mida": "2",
+          "priority": "1"
+        },
+        {
+          "id_problema": 14519,
+          "id_zona": "3",
+          "id_tipus_situacio": "2",
+          "tipus_situacio": "Neu ventada",
+          "origen": "2",
+          "tendencia": "3",
+          "mida": "1",
           "priority": "2"
         }
       ]
@@ -115,7 +115,7 @@
       "tendencia": "A terreny obac continuarà sent possible el desencadenament de plaques de vent al pas de persones, mentre que a solanes tendirà a assentar. Perill EN DESCENS. ",
       "problems": [
         {
-          "id_problema": 14500,
+          "id_problema": 14520,
           "id_zona": "4",
           "id_tipus_situacio": "2",
           "tipus_situacio": "Neu ventada",
@@ -135,10 +135,10 @@
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
       "distribucio_mantell": "Trobem presència de neu des de fons de vall, amb més continuitat a partir de 1.800 m. En general, hi ha poc gruix, i el mantell no és esquiable, excepte a alguna fondalada amb sobreacumulacions.",
-      "tendencia": "L'estabilitat del mantell nival serà similar, i haurem de parar atenció al terreny més elevat del sector on seràn possibles allaus accidentals. Perill ESTACIONARI. ",
+      "tendencia": "Continuaran els problemes locals de plaques, encara sensibles al desencadenament accidental. Perill ESTACIONARI. ",
       "problems": [
         {
-          "id_problema": 14509,
+          "id_problema": 14521,
           "id_zona": "5",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -156,12 +156,12 @@
       "perill_numeric": 1,
       "cota_critica": "",
       "situacio_primaria": "Neu ventada",
-      "situacio_secundaria": "",
-      "distribucio_mantell": "Tot i que podem trobar neu pràcticament a qualsevol cota per les nevades de dimarts, el mantell presenta certa continuïtat a partir dels 1.800 m. El mantell no és esquiable, en general, malgrat trobar acumulacions que en alguns punts superen els 25 o 30 cm.",
-      "tendencia": "A terreny obac continuarà sent possible el desencadenament de plaques de vent al pas de persones, mentre que a solanes tendirà a assentar. Perill EN DESCENS. ",
+      "situacio_secundaria": "Capes febles persistents",
+      "distribucio_mantell": "Tot i que podem trobar neu des de cotes més baixes per les nevades de dimarts, el mantell presenta certa continuïtat a partir dels 1.800 m. El mantell no és esquiable, en general, malgrat trobar acumulacions que en alguns punts superen els 30 cm.",
+      "tendencia": "Tendència a l'estabilització progressiva de les plaques de vent, al temps que podrà humitejar superficialment la neu. Perill EN LLEU DESCENS. ",
       "problems": [
         {
-          "id_problema": 14502,
+          "id_problema": 14522,
           "id_zona": "6",
           "id_tipus_situacio": "2",
           "tipus_situacio": "Neu ventada",
@@ -169,6 +169,16 @@
           "tendencia": "3",
           "mida": "1",
           "priority": "1"
+        },
+        {
+          "id_problema": 14524,
+          "id_zona": "6",
+          "id_tipus_situacio": "3",
+          "tipus_situacio": "Capes febles persistents",
+          "origen": "2",
+          "tendencia": "2",
+          "mida": "1",
+          "priority": "2"
         }
       ]
     },
@@ -184,12 +194,12 @@
       "tendencia": "No hi haurà canvis significatius. Perill ESTACIONARI. ",
       "problems": [
         {
-          "id_problema": 14499,
+          "id_problema": 14525,
           "id_zona": "7",
           "id_tipus_situacio": "2",
           "tipus_situacio": "Neu ventada",
           "origen": "2",
-          "tendencia": "2",
+          "tendencia": "3",
           "mida": "1",
           "priority": "1"
         }
