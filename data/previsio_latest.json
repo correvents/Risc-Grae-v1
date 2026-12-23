@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-22T19:20:22.503Z",
+  "dataConsulta": "2026-12-23T05:45:23.573Z",
   "avui": {
-    "data": "2026-12-22",
-    "variables": {
-      "estatDelCel": "Cel cobert o molt ennuvolat a la cara nord del Pirineu al llarg del dia. A la resta de Catalunya el cel tendirà a quedar serè o poc ennuvolat. ",
-      "precipitacions": "S'espera precipitació continuada i d'intensitat entre feble i moderada a l'extrem nord del Pirineu, sobretot al vessant nord de la serralada. \nAl Pirineu, la cota de neu se situarà al voltant dels 800 metres i puntualment podrà baixar fins als 600 metres. Fora del Pirineu, s'acumularan quantitats entre minses i poc abundants. Malgrat això, al vessant nord del Pirineu, els gruixos de neu seran molt abundants (entre 10 i 40 cm), abundants a la resta de l'extrem nord (entre 5 i 10 cm) i minsos a la resta del sector (fins a 2 cm). ",
-      "temperatures": "La temperatura màxima serà lleugerament més baixa.",
-      "visibilitat": "La visibilitat serà dolenta a l'extrem nord del Pirineu durant tota la jornada, sobretot al vessant nord del Pirineu. A la resta del territori serà bona o excel·lent. A més, al Pirineu hi haurà torb, que reduirà acusadament la visibilitat.",
-      "vent": "Vent de component oest entre fluix i moderat, amb cops forts a la meitat sud. A la meitat nord, bufarà vent de component nord fort amb cops molt forts. Hi haurà torb al Pirineu. Amb tot, a l'interior del quadrant nord-est, podrà bufar fluix amb alguns cops moderats i de direcció variable."
-    }
-  },
-  "dema": {
     "data": "2026-12-23",
     "variables": {
       "estatDelCel": "Cel serè o poc ennuvolat pel pas d'alguns núvols alts. Malgrat això, el cel romandrà entre mig i molt ennuvolat al vessant nord del Pirineu i als Ports al matí, mentre que a la tarda quedarà poc ennuvolat.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà moderadament més baixa. Per la seva banda, la temperatura màxima serà lleugerament més alta al litoral i a la vall de l'Ebre.",
       "visibilitat": "La visibilitat serà entre bona i excel·lent a tot el país. Al vessant nord del Pirineu, en canvi, serà regular de matinada amb presència d'alguns bancs de boira. A la tarda la visibilitat també serà entre bona i excel·lent al vessant nord del Pirineu.",
       "vent": "Durant la matinada el vent de component nord bufarà fort i amb cops molt forts a l'Alt Empordà i al Pirineu, com també el mestral a les Terres de l'Ebre. A la tarda es mantindrà el vent de component nord amb cops molt forts a l'Alt Empordà i al Pirineu, però el mestral perdrà intensitat a les Terres de l'Ebre. Independentment, a l'interior el vent bufarà fluix i de direcció variable durant el dia. Al litoral, predominarà el mestral moderat amb algun cop fort al sector central i sud i la tramuntana a la Costa Brava, moderada amb algun cop fort. "
+    }
+  },
+  "dema": {
+    "data": "2026-12-24",
+    "variables": {
+      "estatDelCel": "Predominarà el cel seré arreu del territori. Tot i això, creuaran algunes bandes de núvols alts al llarg del dia, sobretot a la meitat nord. Independentment, fins a migdia el cel estarà cobert per núvols baixos a Ponent, l'interior de les Terres de l'Ebre i la Catalunya central. Durant la tarda la nuvolositat tendirà a trencar-se a Ponent i a l'interior de les Terres de l'Ebre, malgrat que podrà persistir al nord de la depressió central i a punts de l'altiplà central durant tota la jornada.",
+      "precipitacions": "No s'espera precipitació.",
+      "temperatures": "Temperatura mínima semblant o lleugerament més alta. Per la seva banda, la temperatura màxima pujarà moderadament o puntualment de forma acusada, sobretot a l'extrem nord-est. Independentment, a Ponent i punts de la depressió Central, la temperatura màxima serà moderadament més baixa.",
+      "visibilitat": "Serà excel·lent arreu del país, si bé es formaran bancs de boira i boirina matinals a valls i fondalades que deixaran la visibilitat regular o dolenta. A Ponent i a la vall de l'Ebre, persistiran fins a migdia i es formaran de nou al vespre.",
+      "vent": "Durant el dia, bufarà el mestral a la meitat sud, moderat amb alguns cops forts al litoral de Tarragona. A l'Empordà el vent del nord bufarà moderat amb cops forts al nord del sector. A l'interior el vent bufarà fluix i de direcció variable."
     }
   }
 }
