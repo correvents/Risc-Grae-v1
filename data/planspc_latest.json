@@ -1,4 +1,19 @@
 {
-  "actualitzat": "2026-12-26T09:50:25.006Z",
-  "plans": []
+  "actualitzat": "2026-12-26T13:45:23.602Z",
+  "plans": [
+    {
+      "plaicona": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT_VENT.png"
+      },
+      "plaacronim": "VENTCAT",
+      "planom": "Pla Especial d'Emergències per Risc de Vent a Catalunya",
+      "plafase": "PREALERTA",
+      "plaactivat": "NO",
+      "fasedatahora": "26/12/2026 11:25",
+      "comunicatpdf": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129775_INICI--NOACTIVAT_VENTCAT_202612261153.pdf"
+      },
+      "descripcio": "SMP Vent 2/6 - Diumenge 27 - "
+    }
+  ]
 }
