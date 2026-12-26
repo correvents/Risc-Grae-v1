@@ -1,12 +1,12 @@
 {
-  "dataConsulta": "2026-12-26T14:43:54.774Z",
+  "dataConsulta": "2026-12-26T19:20:20.033Z",
   "avisos": [
     {
       "meteor": "Vent",
       "estat": "Vigent",
       "dataInici": "2026-12-27T06:00Z",
       "dataFi": "2026-12-28T05:59Z",
-      "dataEmisio": "2026-12-26T08:56Z",
+      "dataEmisio": "2026-12-26T16:43Z",
       "comentari": "El vent bufarà de component nord i oest. Al Pirineu, el llindar d'avís és probable que se superi a cotes altes. ",
       "dies": [
         {
@@ -30,8 +30,8 @@
               "comarca": 2,
               "comarcaNom": "Alt Empordà",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
               "periodes": [
                 "06-12",
@@ -69,8 +69,8 @@
               "comarca": 25,
               "comarcaNom": "Pallars Jussà",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
                 "12-18",
@@ -95,8 +95,8 @@
               "comarca": 5,
               "comarcaNom": "Alta Ribagorça",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
                 "12-18",
@@ -121,8 +121,8 @@
               "comarca": 26,
               "comarcaNom": "Pallars Sobirà",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
                 "12-18",
@@ -160,8 +160,8 @@
               "comarca": 9,
               "comarcaNom": "Baix Ebre",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
               "periodes": [
                 "06-12",
@@ -173,8 +173,8 @@
               "comarca": 22,
               "comarcaNom": "Montsià",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 108 km/h (30 m/s)",
               "periodes": [
                 "06-12",
@@ -291,7 +291,7 @@
       "estat": "Vigent",
       "dataInici": "2026-12-27T12:00Z",
       "dataFi": "2026-12-27T23:59Z",
-      "dataEmisio": "2026-12-26T08:56Z",
+      "dataEmisio": "2026-12-26T16:45Z",
       "comentari": "La direcció d'onatge predominant serà del nord, amb mar de fons. El llindar d’avís se superarà al nord del cap de Creus i al cap de Begur. ",
       "dies": [
         {
