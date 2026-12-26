@@ -1,6 +1,6 @@
 {
   "data": "2026-12-26",
-  "actualitzat": "2026-12-26T06:14:56.769Z",
+  "actualitzat": "2026-12-26T09:40:28.017Z",
   "resultats": [
     {
       "punt": {
@@ -15,7 +15,7 @@
         "dades": {
           "tmaxMati": 3.4,
           "precMati": 0,
-          "ventMaxMati": 7.2,
+          "ventMaxMati": 7,
           "wmoMati": 3,
           "tminTarda": 2.9,
           "tmaxTarda": 7.9,
@@ -59,7 +59,7 @@
         "dades": {
           "tmaxMati": 10.5,
           "precMati": 0,
-          "ventMaxMati": 7,
+          "ventMaxMati": 7.2,
           "wmoMati": 3,
           "tminTarda": 5,
           "tmaxTarda": 12.5,
@@ -68,7 +68,7 @@
           "ventMaxTarda": 8.2,
           "ventMaxDirTarda": 337,
           "wmoTarda": 3,
-          "avg30d": 5.149999999999999
+          "avg30d": 5.153124999999998
         }
       },
       "dema": {
@@ -86,7 +86,7 @@
           "ventMaxTarda": 14.4,
           "ventMaxDirTarda": 4,
           "wmoTarda": 71,
-          "avg30d": 5.149999999999999
+          "avg30d": 5.153124999999998
         }
       }
     },
@@ -147,7 +147,7 @@
         "dades": {
           "tmaxMati": 7.1,
           "precMati": 0,
-          "ventMaxMati": 4.3,
+          "ventMaxMati": 4.6,
           "wmoMati": 3,
           "tminTarda": 5.8,
           "tmaxTarda": 10.6,
@@ -189,18 +189,18 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": 5.7,
+          "tmaxMati": 5.8,
           "precMati": 0,
           "ventMaxMati": 6.2,
           "wmoMati": 3,
           "tminTarda": 4.1,
-          "tmaxTarda": 9.3,
+          "tmaxTarda": 9.4,
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 5.4,
           "ventMaxDirTarda": 222,
           "wmoTarda": 3,
-          "avg30d": 4.946875
+          "avg30d": 4.95
         }
       },
       "dema": {
@@ -218,7 +218,7 @@
           "ventMaxTarda": 20.9,
           "ventMaxDirTarda": 333,
           "wmoTarda": 3,
-          "avg30d": 4.946875
+          "avg30d": 4.95
         }
       }
     },
@@ -279,7 +279,7 @@
         "nivell": 0,
         "factors": [],
         "dades": {
-          "tmaxMati": 10.7,
+          "tmaxMati": 10.9,
           "precMati": 0,
           "ventMaxMati": 20.5,
           "wmoMati": 1,
@@ -288,7 +288,7 @@
           "precTarda": 0,
           "neuTarda": 0,
           "ventMaxTarda": 3.3,
-          "ventMaxDirTarda": 319,
+          "ventMaxDirTarda": 131,
           "wmoTarda": 3,
           "avg30d": 4.921875
         }
