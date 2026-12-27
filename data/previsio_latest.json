@@ -1,13 +1,13 @@
 {
-  "dataConsulta": "2026-12-27T06:01:14.064Z",
+  "dataConsulta": "2026-12-27T09:40:20.887Z",
   "avui": {
     "data": "2026-12-27",
     "variables": {
-      "estatDelCel": "El cel estarà molt ennuvolat o cobert al vessant nord del Pirineu a partir del matí. A la resta el cel estarà poc ennuvolat per núvols alts, sobretot al terç nord del país, on també n'hi haurà de mitjans que deixaran el cel mig ennuvolat. Independentment, al nord del litoral i prelitoral central i al sud de la Costa Brava es formaran intervals de núvols baixos locals que podran deixar el cel entre mig i molt ennuvolat. A més, fins a migdia hi haurà alguns estrats baixos a punts de Ponent, sobretot a l'est del sector, que localment seran persistents.  ",
-      "precipitacions": "A partir del matí s'espera precipitació feble al vessant nord del Pirineu. S'acumularan quantitats minses, o poc abundants a cotes mitjanes i elevades. La cota de neu baixarà dels 1.600 als 1.200 metres, si bé a partir del vespre tornarà a pujar fins als 1.600 metres. \n",
-      "temperatures": "La temperatura, tant mínima com màxima, serà més baixa, amb un descens localment acusat de la màxima a l'interior. La mínima s'assolirà al final de la jornada. Hi haurà glaçades, en general febles, a l'interior del terç nord.",
+      "estatDelCel": "Cel poc o mig ennuvolat per núvols alts i mitjans. Independentment, al vessant nord del Pirineu estarà cobert o molt ennuvolat al llarg del dia, mentre que al nord del litoral i prelitoral central i al sud de la Costa Brava es formaran intervals de núvols baixos locals que deixaran el cel entre mig i molt ennuvolat. A més, fins a migdia hi haurà alguns estrats baixos a punts de Ponent, sobretot a l'est del sector, que localment seran persistents.  ",
+      "precipitacions": "S'espera precipitació feble al vessant nord del Pirineu. S'acumularan quantitats minses, o poc abundants a cotes mitjanes i elevades. La cota de neu voltarà els 1400 i pujarà fins al voltant dels 1600-1700 metres al final del dia. ",
+      "temperatures": "La temperatura màxima en descens entre lleuger i moderat, localment acusat a l'interior.",
       "visibilitat": "La visibilitat serà bona o excel·lent, tret del vessant nord del Pirineu on serà regular o dolenta, especialment a cotes mitjanes i elevades. Independentment, hi haurà alguns bancs de boira matinals en fondalades de l'interior que a l'est de Ponent podran persistir fins al final del matí. ",
-      "vent": "Bufarà vent de component nord i nord-oest moderat a l'Empordà i a l'extrem sud del país, amb probabilitat de cops molt forts (més de 90 km/h) als sectors més exposats. A cotes altes del Pirineu bufarà entre moderat i fort, amb cops molt forts (més de 90 km(h), sobretot a partir de la tarda. A la resta del territori bufarà de component oest entre fluix i moderat, tret del sector central del litoral i prelitoral, així com a l'interior del quadrant nord-est, on serà fluix i de direcció variable. "
+      "vent": "Bufarà vent de component nord i nord-oest moderat a l'Empordà i a l'extrem sud del país, amb probabilitat de cops molt forts (més de 90 km/h) als sectors més exposats. A cotes altes del Pirineu bufarà entre moderat i fort, amb cops molt forts (més de 90 km/h), sobretot a partir de migdia. A la resta del territori bufarà de component oest entre fluix i moderat, tret del sector central del litoral i prelitoral, així com a l'interior del quadrant nord-est, on serà fluix i de direcció variable. "
     }
   },
   "dema": {
@@ -15,9 +15,9 @@
     "variables": {
       "estatDelCel": "El cel estarà poc ennuvolat pel pas d'alguns núvols alts i mitjans en general, amb nuvolositat més compacta al vessant nord del Pirineu, on hi haurà núvols baixos fins a migdia que deixaran el cel molt ennuvolat. Hi haurà estrats baixos a punts de Ponent i del Prelitoral sud. ",
       "precipitacions": "De matinada, és possible alguna precipitació feble i minsa al vessant nord del Pirineu. Cota de neu al voltant dels 1.800 metres.",
-      "temperatures": "La temperatura mínima serà lleugerament més alta a l'Empordà i al sud-oest de Ponent, i lleugerament més baixa a la resta del territori. La màxima pujarà lleugerament en general, tret del sud-oest del país, on serà semblant. Hi haurà glaçades febles al Pirineu.",
+      "temperatures": "La temperatura mínima serà similar en general. La màxima pujarà lleugerament en general, localment de manera moderada. Hi haurà glaçades febles al Pirineu.",
       "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això, hi haurà alguns bancs de boira en fondalades de l'interior que a punts de Ponent podran persistir tota la jornada. ",
-      "vent": "Bufarà vent de component nord al Pirineu i de nord-oest a l'Empordà i al sud de les Terres de l'Ebre, moderat amb cops molt forts. A la resta del territori serà fluix, amb predomini del component oest. A partir de migdia, tendirà a afluixar."
+      "vent": "Bufarà vent de component nord al Pirineu i a l'Empordà i del nord-oest al sud de les Terres de l'Ebre, moderat amb cops forts i localment molt forts a l'extrem nord del litoral a l'inici i al final de la jornada, si bé en general tendirà a afluixar a partir de migdia. A la resta del territori serà fluix, amb predomini del component oest, malgrat que al litoral girarà a component sud fluix al centre del dia. "
     }
   }
 }
