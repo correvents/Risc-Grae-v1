@@ -1,6 +1,6 @@
 {
   "data": "2026-12-27",
-  "actualitzat": "2026-12-27T05:50:29.343Z",
+  "actualitzat": "2026-12-27T06:01:20.367Z",
   "resultats": [
     {
       "punt": {
@@ -64,7 +64,7 @@
           "tminTarda": -0.3,
           "tmaxTarda": 1.6,
           "precTarda": 1.25,
-          "neuTarda": 0.89,
+          "neuTarda": 0.9600000000000001,
           "ventMaxTarda": 15.1,
           "ventMaxDirTarda": 270,
           "wmoTarda": 73,
@@ -108,10 +108,10 @@
           "tminTarda": -1.2,
           "tmaxTarda": 0,
           "precTarda": 0.48,
-          "neuTarda": 0.07,
+          "neuTarda": 0,
           "ventMaxTarda": 24.2,
           "ventMaxDirTarda": 272,
-          "wmoTarda": 71,
+          "wmoTarda": 3,
           "avg30d": 3.259375
         }
       },
