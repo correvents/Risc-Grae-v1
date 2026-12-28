@@ -1,13 +1,57 @@
 {
-  "dataConsulta": "2026-12-28T14:15:56.552Z",
+  "dataConsulta": "2026-12-28T17:17:39.956Z",
   "avisos": [
+    {
+      "meteor": "Estat de la mar",
+      "estat": "Ampliat",
+      "dataInici": "2026-12-28T18:00Z",
+      "dataFi": "2026-12-29T05:59Z",
+      "dataEmisio": "2026-12-28T08:44Z",
+      "comentari": "El llindar d’avís és possible que se superi al nord del cap de Creus.",
+      "dies": [
+        {
+          "dia": "2026-12-28",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2026-12-29",
+          "afectacions": [
+            {
+              "zona": "Comarca 99",
+              "comarca": 99,
+              "comarcaNom": "Comarca 99",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Onades > 2.50 metres (maregassa)",
+              "periodes": [
+                "00-06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "meteor": "Estat de la mar",
       "estat": "Vigent",
       "dataInici": "2026-12-28T18:00Z",
       "dataFi": "2026-12-29T05:59Z",
-      "dataEmisio": "2026-12-28T08:44Z",
-      "comentari": "El llindar d’avís és possible que se superi al nord del cap de Creus.",
+      "dataEmisio": "2026-12-28T16:34Z",
+      "comentari": "El llindar d’avís és possible que se superi al nord del cap de Creus.  La direcció de l'onatge serà de component nord.",
       "dies": [
         {
           "dia": "2026-12-28",
