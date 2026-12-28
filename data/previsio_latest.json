@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-27T19:20:19.800Z",
+  "dataConsulta": "2026-12-28T05:45:21.982Z",
   "avui": {
-    "data": "2026-12-27",
-    "variables": {
-      "estatDelCel": "Cel molt ennuvolat per núvols alts i mitjans. Independentment, al vessant nord del Pirineu estarà cobert o molt ennuvolat al llarg del dia. A més, hi haurà alguns estrats baixos a punts de Ponent.",
-      "precipitacions": "S'espera precipitació feble al vessant nord del Pirineu. S'acumularan quantitats minses, o poc abundants a cotes mitjanes i elevades. La cota de neu voltarà els 1600-1700 metres al final del dia. ",
-      "temperatures": "La temperatura en descens entre lleuger i moderat.",
-      "visibilitat": "La visibilitat serà bona, tret del vessant nord del Pirineu on serà regular o dolenta, especialment a cotes mitjanes i elevades. Independentment, al final del dia hi haurà alguns bancs de boira en fondalades de l'interior.",
-      "vent": "Bufarà vent de component nord i nord-oest moderat a l'Empordà i a l'extrem sud del país. A cotes altes del Pirineu bufarà entre moderat i fort, amb alguns cops molt forts (més de 90 km/h). A la resta del territori bufarà de component oest entre fluix i moderat, tret del sector central del litoral i prelitoral, així com a l'interior del quadrant nord-est, on serà fluix i de direcció variable. "
-    }
-  },
-  "dema": {
     "data": "2026-12-28",
     "variables": {
       "estatDelCel": "El cel estarà poc ennuvolat pel pas d'alguns núvols alts i mitjans en general, amb nuvolositat més compacta al vessant nord del Pirineu, on hi haurà núvols baixos fins a migdia que deixaran el cel molt ennuvolat. Hi haurà estrats baixos a punts de Ponent i del Prelitoral sud. ",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà similar en general. La màxima pujarà lleugerament en general, localment de manera moderada. Hi haurà glaçades febles al Pirineu.",
       "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això, hi haurà alguns bancs de boira en fondalades de l'interior que a punts de Ponent podran persistir tota la jornada. ",
       "vent": "Bufarà vent de component nord al Pirineu i a l'Empordà i del nord-oest al sud de les Terres de l'Ebre, moderat amb cops forts i localment molt forts a l'extrem nord del litoral a l'inici i al final de la jornada, si bé en general tendirà a afluixar a partir de migdia. A la resta del territori serà fluix, amb predomini del component oest, malgrat que al litoral girarà a component sud fluix al centre del dia. "
+    }
+  },
+  "dema": {
+    "data": "2026-12-29",
+    "variables": {
+      "estatDelCel": "Hi haurà intervals de núvols baixos a molts indrets del país, sobretot a l'interior i al sector central del litoral, si bé al centre del dia seran més trencats. Al Pirineu, a l'extrem sud i nord-est estarà serè. ",
+      "precipitacions": "No s'espera precipitació.",
+      "temperatures": "La temperatura mínima serà entre similar o lleugerament més baixa, si bé a Ponent podrà pujar lleugerament. Hi haurà inversió tèrmica, amb glaçades febles al Pirineu i a fondalades de l'interior. La màxima serà entre lleugerament i moderadament més baixa. ",
+      "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això, hi haurà alguns bancs de boira en fondalades de l'interior que a punts de Ponent podran persistir tota la jornada. ",
+      "vent": "Bufarà vent de component nord al Pirineu i de nord-oest a l'Empordà i al sud de les Terres de l'Ebre, moderat amb cops molt forts. A la resta del territori serà fluix i i de direcció variable."
     }
   }
 }
