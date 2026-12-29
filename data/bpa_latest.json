@@ -1,8 +1,8 @@
 {
   "data": "2026-12-29",
-  "actualitzat": "2026-12-29T13:50:28.541Z",
+  "actualitzat": "2026-12-29T15:28:38.527Z",
   "font": "ICGC - Institut Cartogràfic i Geològic de Catalunya",
-  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-28_cat.pdf",
+  "url_pdf": "https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_2026-12-29_cat.pdf",
   "zones": [
     {
       "nom": "Aran - Franja Nord Pallaresa",
@@ -12,11 +12,11 @@
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "Lliscaments basals",
-      "distribucio_mantell": "Trobem neu a terra a partir d'uns 1.300 m a obagues, esquiable per damunt de 1.900 m. En general, els gruixos a 2.200 m es mouen entre els 30 i els 50 cm, normals per l'època de l'any, amb sobreacumulacions més destacades a causa del vent. A la Franja Nord Pallaresa hi ha freqüents deflacions per damunt del nivell del bosc. ",
-      "tendencia": "Les condicions d'estabilitat seran molt similars a les actuals. Perill ESTACIONARI",
+      "distribucio_mantell": "Trobem neu a terra a partir d'uns 1.300 m a obagues, esquiable per damunt d'uns 1.900 m. En general, els gruixos a 2.200 m es mouen entre els 30 i els 50 cm, normals per l'època de l'any, amb sobreacumulacions més destacades a causa del vent. A la Franja Nord Pallaresa hi ha freqüents deflacions per damunt del nivell del bosc.",
+      "tendencia": "Les nevades, poc abundants, amb vent moderat per dijous 31 podrien inestabilitzar el mantell amb la formació de noves plaques. Perill en LLEU AUGMENT.",
       "problems": [
         {
-          "id_problema": 14558,
+          "id_problema": 14576,
           "id_zona": "1",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -26,12 +26,12 @@
           "priority": "1"
         },
         {
-          "id_problema": 14559,
+          "id_problema": 14575,
           "id_zona": "1",
           "id_tipus_situacio": "5",
           "tipus_situacio": "Lliscaments basals",
           "origen": "1",
-          "tendencia": "2",
+          "tendencia": "3",
           "mida": "2",
           "priority": "2"
         }
@@ -40,16 +40,16 @@
     {
       "nom": "Ribagorçana - Vall Fosca",
       "id_zona": "2",
-      "perill": "MODERAT (2)",
-      "perill_numeric": 2,
+      "perill": "FEBLE (1)",
+      "perill_numeric": 1,
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "Trobem neu a partir de 1.600 m en terreny obac, per bé que per damunt del nivell del bosc són freqüents les deflacions. A orientacions assolellades el mantell és present per damunt de 1.700 m. El mantell és difícilment esquiable a causa de la distribució irregular de la neu i de les deflacions generades pel vent. Els gruixos a 2.500 m són normals per l'època de l'any. ",
-      "tendencia": "L'estabilitat del mantell nival serà similar. Perill ESTACIONARI",
+      "distribucio_mantell": "Trobem neu a partir d'uns 1.600 m en terreny obac, per bé que per damunt del nivell del bosc són freqüents les deflacions. A solanes el mantell, discontinu, és present per damunt d'uns 1.800 m. El mantell és difícilment esquiable a causa de la distribució irregular de la neu i de les deflacions generades pel vent. Els gruixos a 2.500 m són normals per l'època de l'any.",
+      "tendencia": "No es preveuen canvis significatius en l’estabilitat del mantell. Perill ESTACIONARI.",
       "problems": [
         {
-          "id_problema": 14561,
+          "id_problema": 14574,
           "id_zona": "2",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -63,16 +63,16 @@
     {
       "nom": "Pallaresa",
       "id_zona": "3",
-      "perill": "MODERAT (2)",
-      "perill_numeric": 2,
+      "perill": "FEBLE (1)",
+      "perill_numeric": 1,
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "Trobem neu a partir de 1.700 m en terreny obac, esquiable per damunt d'uns 1.800 m, amb freqüents deflacions per damunt del nivell del bosc. A solanes hi ha neu per damunt d'uns 1.800 m. Els gruixos a 2.500 m són normals per l'època de l'any. ",
-      "tendencia": "Les capes febles persistents de la base del mantell continuaran sent el principal problema d'allaus. Perill ESTACIONARI.",
+      "distribucio_mantell": "Trobem neu a partir d’uns 1.800 m en terreny obac, esquiable però amb freqüents deflacions per damunt del nivell del bosc. A solanes hi ha neu per damunt d'uns 2.000 m, sovint discontínua. Els gruixos són molt irregulars a causa del fort vent de dies enrere.",
+      "tendencia": "No es preveuen canvis significatius en l’estabilitat del mantell. Perill ESTACIONARI.",
       "problems": [
         {
-          "id_problema": 14563,
+          "id_problema": 14573,
           "id_zona": "3",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -86,22 +86,22 @@
     {
       "nom": "Perafita-Puigpedrós",
       "id_zona": "4",
-      "perill": "MODERAT (2)",
-      "perill_numeric": 2,
+      "perill": "FEBLE (1)",
+      "perill_numeric": 1,
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "El mantell presenta certa continuïtat a partir dels 1.900 m. El mantell no és esquiable, en general, amb gruixos al voltant de 20-30 cm a 2.200 m, valors lleugerament deficitaris per l'època de l'any. ",
-      "tendencia": "A terreny obac continuarà sent possible el desencadenament de plaques de vent al pas de persones. Perill ESTACIONARI. ",
+      "distribucio_mantell": "El mantell es presenta força discontinu, fins i tot fins a cotes altes, i no és esquiable en general, amb gruixos al voltant de 10-20 cm a 2.200 m, valors lleugerament deficitaris per l'època de l'any.",
+      "tendencia": "No es preveuen canvis significatius en l’estabilitat del mantell. Perill ESTACIONARI.",
       "problems": [
         {
-          "id_problema": 14565,
+          "id_problema": 14572,
           "id_zona": "4",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
           "origen": "2",
           "tendencia": "2",
-          "mida": "2",
+          "mida": "1",
           "priority": "1"
         }
       ]
@@ -114,11 +114,11 @@
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "Trobem presència de neu des de 1.600 m, esquiable a partir d'uns 2.100 m. Als sectors més exposats al vent no es pot circular amb seguretat ja que es troben fortament deflactats. Els gruixos a 2.100 m volten els 20-30 cm, valors normals per l'època de l'any. ",
-      "tendencia": "Les condicions del mantell seran molt similars a les actuals. ",
+      "distribucio_mantell": "Trobem presència de neu a partir d’uns 1.700 m, en general difícilment esquiable. Els gruixos a uns 2.100 m volten els 20 cm, valors lleugerament per sota dels normals per l'època de l'any.",
+      "tendencia": "Les condicions del mantell seran molt similars a les actuals. Perill ESTACIONARI.",
       "problems": [
         {
-          "id_problema": 14566,
+          "id_problema": 14571,
           "id_zona": "5",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -137,11 +137,11 @@
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "Hi ha neu per damunt d'uns 1.600 m en orientació nord i de 2.300 m en orientacions sud. El mantell només esquiable a obagues per damunt de 2.100 m. Al vessant sud del Moixeró la presència de neu és testimonial.",
-      "tendencia": "No hi haurà canvis importants en l'estabilitat del mantell. Perill ESTACIONARI. ",
+      "distribucio_mantell": "Hi ha neu per damunt d'uns 1.700 m en orientació nord, i presència testimonial en orientacions sud, per damunt d’uns 2.300 m. El mantell només és esquiable, de forma precària, a obagues per damunt d’uns 2.100 m.",
+      "tendencia": "No es preveuen canvis significatius en l’estabilitat del mantell. Perill ESTACIONARI.",
       "problems": [
         {
-          "id_problema": 14567,
+          "id_problema": 14570,
           "id_zona": "6",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
@@ -160,11 +160,11 @@
       "cota_critica": "",
       "situacio_primaria": "Capes febles persistents",
       "situacio_secundaria": "",
-      "distribucio_mantell": "Trobem presència de neu a partir dels 1.700 m a orientacions nord i de 1.900 m en orientacions sud. A sectors exposats al vent el mantell ha quedat fortament deflactat pel vent, en especial a obagues. En conjunt el mantell no és esquiable i els gruixos a 2.000 m, per sota de 10 cm, són deficitaris per l'època de l'any. ",
-      "tendencia": "Les condicions seran molt similars. Perill ESTACIONARI.",
+      "distribucio_mantell": "Trobem presència de neu, tot i que molt irregular i variable, a partir d’uns 1.700 m a orientacions nord i de 1.900 m a orientacions sud. A sectors exposats al vent el mantell ha quedat fortament deflactat pel vent, en especial a obagues. En conjunt el mantell no és esquiable i els gruixos a uns 2.000 m, per sota dels 10 cm, són deficitaris per l'època de l'any.",
+      "tendencia": "No es preveuen canvis significatius en l’estabilitat del mantell. Perill ESTACIONARI.",
       "problems": [
         {
-          "id_problema": 14568,
+          "id_problema": 14569,
           "id_zona": "7",
           "id_tipus_situacio": "3",
           "tipus_situacio": "Capes febles persistents",
