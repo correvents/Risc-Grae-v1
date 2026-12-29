@@ -1,6 +1,6 @@
 {
   "data": "2026-12-29",
-  "actualitzat": "2026-12-29T13:45:27.602Z",
+  "actualitzat": "2026-12-29T13:50:30.701Z",
   "resultats": [
     {
       "punt": {
@@ -229,8 +229,42 @@
         "lon": 2.148,
         "alt": 1967
       },
-      "avui": null,
-      "dema": null
+      "avui": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": 8.8,
+          "precMati": 0,
+          "ventMaxMati": 8.4,
+          "wmoMati": 0,
+          "tminTarda": 4.1,
+          "tmaxTarda": 9.1,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 2.6,
+          "ventMaxDirTarda": 324,
+          "wmoTarda": 0,
+          "avg30d": 5.771875000000001
+        }
+      },
+      "dema": {
+        "nivell": 0,
+        "factors": [],
+        "dades": {
+          "tmaxMati": 7.1,
+          "precMati": 0,
+          "ventMaxMati": 4.1,
+          "wmoMati": 3,
+          "tminTarda": 4.3,
+          "tmaxTarda": 7.9,
+          "precTarda": 0,
+          "neuTarda": 0,
+          "ventMaxTarda": 7.8,
+          "ventMaxDirTarda": 292,
+          "wmoTarda": 3,
+          "avg30d": 5.771875000000001
+        }
+      }
     },
     {
       "punt": {
