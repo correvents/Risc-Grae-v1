@@ -1,12 +1,12 @@
 {
-  "dataConsulta": "2026-12-30T15:09:50.147Z",
+  "dataConsulta": "2026-12-30T19:20:19.414Z",
   "avisos": [
     {
       "meteor": "Vent",
       "estat": "Vigent",
       "dataInici": "2026-12-31T06:00Z",
-      "dataFi": "2026-12-31T17:59Z",
-      "dataEmisio": "2026-12-30T09:04Z",
+      "dataFi": "2027-01-02T05:59Z",
+      "dataEmisio": "2026-12-30T16:18Z",
       "comentari": "El vent bufarà de component nord i oest. ",
       "dies": [
         {
@@ -34,6 +34,7 @@
               "probabilitat": "Poc probable",
               "llindar": "Ratxa màxima > 90 km/h (25 m/s)",
               "periodes": [
+                "06-12",
                 "12-18"
               ]
             },
@@ -46,6 +47,7 @@
               "probabilitat": "Poc probable",
               "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
               "periodes": [
+                "06-12",
                 "12-18"
               ]
             },
@@ -67,8 +69,8 @@
               "comarca": 3,
               "comarcaNom": "Alt Penedès",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
               "periodes": [
                 "06-12",
@@ -80,8 +82,8 @@
               "comarca": 12,
               "comarcaNom": "Baix Penedès",
               "nivell": "Groc",
-              "grauPerill": 1,
-              "probabilitat": "Poc probable",
+              "grauPerill": 2,
+              "probabilitat": "Probable",
               "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
               "periodes": [
                 "06-12",
@@ -99,6 +101,100 @@
               "periodes": [
                 "06-12",
                 "12-18"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2027-01-01",
+          "afectacions": [
+            {
+              "zona": "Litoral Nord",
+              "comarca": 21,
+              "comarcaNom": "Maresme",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Litoral Nord",
+              "comarca": 34,
+              "comarcaNom": "Selva",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Vallès",
+              "comarca": 41,
+              "comarcaNom": "Vallès Oriental",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2027-01-02",
+          "afectacions": [
+            {
+              "zona": "Litoral Nord",
+              "comarca": 21,
+              "comarcaNom": "Maresme",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "00-06"
+              ]
+            },
+            {
+              "zona": "Litoral Nord",
+              "comarca": 34,
+              "comarcaNom": "Selva",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "00-06"
+              ]
+            },
+            {
+              "zona": "Vallès",
+              "comarca": 40,
+              "comarcaNom": "Vallès Occidental",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "00-06"
+              ]
+            },
+            {
+              "zona": "Vallès",
+              "comarca": 41,
+              "comarcaNom": "Vallès Oriental",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "Ratxa màxima > 72 km/h (20 m/s)",
+              "periodes": [
+                "00-06"
               ]
             }
           ]
