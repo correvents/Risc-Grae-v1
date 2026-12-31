@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-30T19:20:21.001Z",
+  "dataConsulta": "2026-12-31T05:45:33.371Z",
   "avui": {
-    "data": "2026-12-30",
-    "variables": {
-      "estatDelCel": "Durant la jornada es mantindran alguns núvols baixos a punts del litoral central i sud, que localment deixaran el cel mig ennuvolat. A més, també hi haurà estrats baixos o bancs de boira a la depressió Central, que podran persistir durant tota la jornada a punts de Ponent, sobretot al nord-est d'aquest sector. A la resta del país es mantindrà el cel entre mig i molt ennuvolat per núvols alts i mitjans, més compactes a la meitat nord del país.",
-      "precipitacions": "No es descarta algun plugim aïllat al final del dia a la Vall d'Aran. S'acumularan quantitats inapreciables o minses.",
-      "temperatures": "La temperatura serà semblant o lleugerament més baixa en general.",
-      "visibilitat": "La visibilitat serà entre bona i excel·lent en general. Malgrat això, al final de la jornada es formaran bancs de boira a la depressió Central i la Conca de Tremp.",
-      "vent": "Al litoral s'imposarà el vent de component sud-oest entre fluix i moderat, tot i això, a la Costa Brava i la Costa Daurada el vent serà fluix de component nord. A l'interior el vent es mantindrà fluix i de direcció variable. "
-    }
-  },
-  "dema": {
     "data": "2026-12-31",
     "variables": {
       "estatDelCel": "De matinada i durant el matí hi haurà núvols baixos a la depressió Central, al vessant nord del Pirineu i al nord-est que deixaran el cel molt ennuvolat o cobert fins al migdia. A banda, augmentaran els núvols al Pirineu, sobretot al vessant nord i quedarà mig o localment molt ennuvolat.\nD'altra banda, a l'extrem nord-est a partir del matí i en altres indrets del quadrant nord-est a partir de migdia hi haurà nuvolades que també deixaran el cel mig o molt ennuvolat. A la resta de Catalunya, hi predominarà l'ambient assolellat.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima baixarà lleugerament, moderadament al Pirineu on es podrà donar al final del dia. Tot i això, serà lleugerament més alta a les Terres de l'Ebre i a punts del quadrant nord-est. \nPer la seva banda, la temperatura màxima serà semblant o lleugerament més baixa en general, moderadament més baixa al vessant nord. Tot i això, pujarà a Ponent i a l'Alt Empordà.",
       "visibilitat": "Visibilitat entre regular i dolenta per bancs de boira fins a migdia a la depressió Central i punts de la Catalunya Central. A banda, al vessant nord del Pirineu serà regular o dolenta durant tota la jornada. A la resta del territori serà bona o excel·lent.",
       "vent": "Durant tota la jornada s'imposarà el vent de component oest i nord-oest a la meitat sud, moderat amb cops forts i algun de molt fort a partir del final del matí. A banda, a l'Empordà i als cims del Pirineu bufarà de component nord i nord-oest moderat amb algun cop fort durant la tarda. A l'interior del quadrant nord-est es mantindrà fluix i de direcció variable.\nNo obstant això, al quadrant nord-est i a les valls del Pirineu quedarà fluix i de direcció variable."
+    }
+  },
+  "dema": {
+    "data": "2027-01-01",
+    "variables": {
+      "estatDelCel": "Cel enteranyinat pel pas de núvols alts i mitjans de nord-oest a sud-est. Hi haurà estrats baixos a punts de l'interior i del nord-est que tendiran a desaparèixer al llarg del matí. \nD'altra banda, el cel romandrà molt ennuvolat o cobert durant tota la jornada al vessant nord del Pirineu.",
+      "precipitacions": "Durant la matinada i, novament, durant la tarda és possible precipitació feble al vessant nord del Pirineu. La cota de neu se situarà als 800 metres durant la matinada i pujarà fins als 1.600 metres durant la tarda. S'acumularan quantitats minses, localment poc abundants.",
+      "temperatures": "Tant la temperatura mínima com la màxima baixaran lleugerament en general. Hi haurà inversió tèrmica matinal i glaçades febles a punts de l'interior i del nord del país.",
+      "visibilitat": "Visibilitat entre regular i dolenta per bancs de boira matinals al nord de la depressió Central que tendiran a desaparèixer al migdia. A banda, al vessant nord del Pirineu serà regular o dolenta tota la jornada. A la resta del país serà bona o excel·lent. ",
+      "vent": "Durant el matí, el vent bufarà de component oest i nord-oest a la meitat sud, moderat amb alguns cops forts al litoral de Tarragona i al Prelitoral sud. A la tarda, i sobretot al final del dia, el vent de component oest bufarà entre moderat i fort amb alguns cops molt forts en zones elevades del prelitoral central i nord. Al litoral central, durant la tarda, s'imposarà el vent de component sud-oest fort amb alguns cops molt forts. "
     }
   }
 }
