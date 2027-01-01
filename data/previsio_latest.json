@@ -1,16 +1,6 @@
 {
-  "dataConsulta": "2026-12-31T19:20:14.560Z",
+  "dataConsulta": "2027-01-01T05:45:15.213Z",
   "avui": {
-    "data": "2026-12-31",
-    "variables": {
-      "estatDelCel": "Intervals de núvols al terç nord, més abundants i compactes a l'extrem nord del Pirineu on estarà molt ennuvolat o cobert. ",
-      "precipitacions": "S'espera precipitació feble i intermitent durant la jornada al vessant nord del Pirineu. La cota de neu baixarà dels 1.200 fins als 800 metres al final del dia. \nS'acumularan quantitats de precipitació entre minses i poc abundants, sobretot a cotes mitjanes i altes. ",
-      "temperatures": "La temperatura mínima al Pirineu es donarà al final del dia.\nLa temperatura serà lleugerament més baixa, tret de Ponent on serà lleugerament més alta. ",
-      "visibilitat": "Visibilitat entre bona i excel·lent, tret de cotes mitjanes i altes de l'extrem nord del Pirineu on serà entre regular i dolenta. ",
-      "vent": "Durant tota la jornada s'imposarà el vent de component oest i nord-oest a la meitat sud, moderat amb cops forts i algun de molt fort al prelitoral central i sud. A banda, a l'Empordà i als cims del Pirineu bufarà de component nord i nord-oest moderat amb algun cop fort durant la tarda. A l'interior del quadrant nord-est es mantindrà fluix i de direcció variable.\n"
-    }
-  },
-  "dema": {
     "data": "2027-01-01",
     "variables": {
       "estatDelCel": "Cel enteranyinat pel pas de núvols alts i mitjans de nord-oest a sud-est. Hi haurà estrats baixos a punts de l'interior i del nord-est que tendiran a desaparèixer al llarg del matí. \nD'altra banda, el cel romandrà molt ennuvolat o cobert durant tota la jornada al vessant nord del Pirineu.",
@@ -18,6 +8,16 @@
       "temperatures": "La temperatura mínima serà semblant o lleugerament més baixa. Per la seva banda, la temperatura màxima serà semblant o lleugerament més alta.",
       "visibilitat": "Visibilitat entre regular i dolenta per bancs de boira matinals al nord de la depressió Central que tendiran a desaparèixer al migdia. A banda, al vessant nord del Pirineu serà regular o dolenta tota la jornada. A la resta del país serà bona o excel·lent, si bé empitjorarà a les cotes altes de la resta del Pirineu durant la tarda. ",
       "vent": "Durant el matí, el vent bufarà de component oest i nord-oest a la meitat sud, moderat amb alguns cops forts al litoral de Tarragona i al Prelitoral sud. A la tarda, i sobretot al final del dia, el vent de component oest bufarà entre moderat i fort amb alguns cops molt forts (més de 70 km/h) en zones elevades del prelitoral central i nord. Al litoral central, durant la tarda, s'imposarà el vent de component sud-oest fort amb alguns cops molt forts. "
+    }
+  },
+  "dema": {
+    "data": "2027-01-02",
+    "variables": {
+      "estatDelCel": "De matinada i durant el matí, augmentarà la nuvolositat fins a quedar el cel entre molt ennuvolat i cobert arreu. A partir de migdia s'obriran algunes clarianes, tret de l'extrem nord on es mantindrà molt ennuvolat o cobert.",
+      "precipitacions": "Al final de la matinada i durant el matí s'espera precipitació feble i dispersa al terç oest, més probable als Ports i al Pirineu occidental. A partir de la tarda la precipitació es restringirà al Pirineu, sobretot a l'extrem nord, i al massís del Port. A més, durant la tarda i el vespre són possibles alguns ruixats aïllats a l'extrem nord-est. \nLa quantitat de precipitació acumulada serà minsa o poc abundant en general, localment abundant a cotes mitjanes i altes del vessant nord del Pirineu.\nLa cota de neu s'iniciarà al voltant dels 1.800 metres i anirà baixant fins a situar-se al final del dia entorn dels 800 metres.",
+      "temperatures": "La temperatura mínima pujarà entre lleugerament i moderadament. Tot i això, en alguns casos es donarà al final del dia.\nLa temperatura màxima serà més alta.",
+      "visibilitat": "Visibilitat bona en general, i excel·lent durant la tarda. Tot i això, durant la primera meitat del dia serà entre regular i dolenta a zones elevades de la meitat oest, i durant la tarda continuarà dolenta al Pirineu occidental, sobretot al vessant nord.",
+      "vent": "S'imposarà el vent de component oest moderat amb cops forts i alguns de molt forts, sobretot a zones elevades del Prelitoral. Durant la tarda, les ratxes més fortes es concentraran al sud del Principat, alhora que el vent girarà a components nord i oest. La tramuntana entrarà al nord de la Costa Brava a partir de mitja tarda amb cops forts o molt forts."
     }
   }
 }
