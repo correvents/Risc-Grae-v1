@@ -1,5 +1,5 @@
 {
-  "dataConsulta": "2027-01-01T19:30:13.705Z",
+  "dataConsulta": "2027-01-02T05:45:13.176Z",
   "avisos": [
     {
       "meteor": "Vent",
@@ -1708,6 +1708,104 @@
                 "00-06",
                 "06-12",
                 "18-00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meteor": "Neu",
+      "estat": "Ampliat",
+      "dataInici": "2027-01-02T12:00Z",
+      "dataFi": "2027-01-03T11:59Z",
+      "dataEmisio": "2027-01-01T10:05Z",
+      "comentari": "Al Pallars Sobirà i a l'Alta Ribagorça el llindar d'avís és possible que se superi al nord de la comarca.",
+      "dies": [
+        {
+          "dia": "2027-01-02",
+          "afectacions": [
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "12-18",
+                "18-00"
+              ]
+            }
+          ]
+        },
+        {
+          "dia": "2027-01-03",
+          "afectacions": [
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 5,
+              "comarcaNom": "Alta Ribagorça",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 39,
+              "comarcaNom": "Aran",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
+              ]
+            },
+            {
+              "zona": "Pirineu Occidental",
+              "comarca": 26,
+              "comarcaNom": "Pallars Sobirà",
+              "nivell": "Groc",
+              "grauPerill": 1,
+              "probabilitat": "Poc probable",
+              "llindar": "gruix > 20 cm a cotes > 1400 metres",
+              "periodes": [
+                "00-06",
+                "06-12"
               ]
             }
           ]
