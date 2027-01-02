@@ -1,20 +1,6 @@
 {
-  "actualitzat": "2027-01-02T09:50:16.781Z",
+  "actualitzat": "2027-01-02T13:45:17.289Z",
   "plans": [
-    {
-      "plaicona": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT.png"
-      },
-      "plaacronim": "PROCICAT",
-      "planom": "PROCICAT",
-      "plafase": "PREALERTA",
-      "plaactivat": "NO",
-      "fasedatahora": "31/12/2026 11:38",
-      "comunicatpdf": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_ACTUALITZACIO--NOACTIVAT_PROCICAT_202701011135.pdf"
-      },
-      "descripcio": "SMP Estat de la Mar 1 i 2/01 - Onatge"
-    },
     {
       "plaicona": {
         "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT_VENT.png"
@@ -25,9 +11,23 @@
       "plaactivat": "SI",
       "fasedatahora": "01/01/2027 11:40",
       "comunicatpdf": {
-        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--ACTIVAT_VENTCAT_202701011923.pdf"
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129863_ACTUALITZACIO--ACTIVAT_VENTCAT_202701021057.pdf"
       },
       "descripcio": "SMP Vent 31/12 - "
+    },
+    {
+      "plaicona": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/ico_PROCICAT.png"
+      },
+      "plaacronim": "PROCICAT",
+      "planom": "PROCICAT",
+      "plafase": "PREALERTA",
+      "plaactivat": "NO",
+      "fasedatahora": "31/12/2026 11:38",
+      "comunicatpdf": {
+        "url": "https://documents.dadesobertes.gencat.cat/cecat/docs/I-129885_ACTUALITZACIO--NOACTIVAT_PROCICAT_202701021128.pdf"
+      },
+      "descripcio": "SMP Estat de la Mar 1 i 2/01 - Onatge"
     }
   ]
 }
